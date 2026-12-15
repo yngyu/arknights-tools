@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family:
+      "Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+      Meiryo, sans-serif;
+  }
+}

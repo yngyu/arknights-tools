@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+.pnpm-store/
+
+# Synced operator icons (fetched via sync-data; not committed to Git)
+public/img/operators/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

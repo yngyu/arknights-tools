@@ -1,0 +1,2423 @@
+{
+  "sourceUrl": "https://arknights.wikiru.jp/?%E5%85%AC%E9%96%8B%E6%B1%82%E4%BA%BA#xa39b010",
+  "sourceUpdatedAt": "2026/10/14",
+  "operatorCount": 158,
+  "operators": [
+    {
+      "id": "confess-47-ce3646",
+      "name": "CONFESS-47",
+      "rarity": 1,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "牽制",
+        "ロボット"
+      ],
+      "addedAt": "2025/10/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?CONFESS-47",
+      "iconPath": "/img/operators/confess-47-ce3646.webp"
+    },
+    {
+      "id": "castle-3-6c5f56",
+      "name": "Castle-3",
+      "rarity": 1,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "支援",
+        "ロボット"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?Castle-3",
+      "iconPath": "/img/operators/castle-3-6c5f56.webp"
+    },
+    {
+      "id": "friston-3-dea3fc",
+      "name": "Friston-3",
+      "rarity": 1,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御",
+        "ロボット"
+      ],
+      "addedAt": "2023/12/05",
+      "wikiUrl": "https://arknights.wikiru.jp/?Friston-3",
+      "iconPath": "/img/operators/friston-3-dea3fc.webp"
+    },
+    {
+      "id": "op-87ff02cbeb",
+      "name": "ジャスティスナイト",
+      "rarity": 1,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "支援",
+        "ロボット"
+      ],
+      "addedAt": "2022/04/28",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-87ff02cbeb.webp"
+    },
+    {
+      "id": "gallus-9984aa",
+      "name": "GALLUS²",
+      "rarity": 1,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "弱化",
+        "ロボット"
+      ],
+      "addedAt": "2026/10/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?GALLUS%C2%B2",
+      "iconPath": "/img/operators/gallus-9984aa.webp"
+    },
+    {
+      "id": "lancet-2-a48e53",
+      "name": "Lancet-2",
+      "rarity": 1,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療",
+        "ロボット"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?Lancet-2",
+      "iconPath": "/img/operators/lancet-2-a48e53.webp"
+    },
+    {
+      "id": "phonor-0-bce19f",
+      "name": "PhonoR-0",
+      "rarity": 1,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "遠距離",
+        "ロボット",
+        "元素"
+      ],
+      "addedAt": "2024/10/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?PhonoR-0",
+      "iconPath": "/img/operators/phonor-0-bce19f.webp"
+    },
+    {
+      "id": "thrm-ex-1cfdd6",
+      "name": "THRM-EX",
+      "rarity": 1,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "近距離",
+        "爆発力",
+        "ロボット"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?THRM-EX",
+      "iconPath": "/img/operators/thrm-ex-1cfdd6.webp"
+    },
+    {
+      "id": "op-c302970cd9",
+      "name": "ヤトウ",
+      "rarity": 2,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "初期",
+        "近距離"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A4%E3%83%88%E3%82%A6",
+      "iconPath": "/img/operators/op-c302970cd9.webp"
+    },
+    {
+      "id": "op-882d0a4cc4",
+      "name": "ノイルホーン",
+      "rarity": 2,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "初期",
+        "近距離"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8E%E3%82%A4%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-882d0a4cc4.webp"
+    },
+    {
+      "id": "op-86dadaee17",
+      "name": "レンジャー",
+      "rarity": 2,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "初期",
+        "遠距離"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-86dadaee17.webp"
+    },
+    {
+      "id": "12f-7910f8",
+      "name": "12F",
+      "rarity": 2,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "初期",
+        "遠距離"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?12F",
+      "iconPath": "/img/operators/12f-7910f8.webp"
+    },
+    {
+      "id": "op-66a22c45c0",
+      "name": "ドゥリン",
+      "rarity": 2,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "初期",
+        "遠距離"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%89%E3%82%A5%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-66a22c45c0.webp"
+    },
+    {
+      "id": "op-978751bebc",
+      "name": "バニラ",
+      "rarity": 3,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%83%8B%E3%83%A9",
+      "iconPath": "/img/operators/op-978751bebc.webp"
+    },
+    {
+      "id": "op-c163781208",
+      "name": "フェン",
+      "rarity": 3,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-c163781208.webp"
+    },
+    {
+      "id": "op-adee440cf3",
+      "name": "プリュム",
+      "rarity": 3,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AA%E3%83%A5%E3%83%A0",
+      "iconPath": "/img/operators/op-adee440cf3.webp"
+    },
+    {
+      "id": "op-860ec6099f",
+      "name": "ポプカル",
+      "rarity": 3,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "生存",
+        "範囲攻撃"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9D%E3%83%97%E3%82%AB%E3%83%AB",
+      "iconPath": "/img/operators/op-860ec6099f.webp"
+    },
+    {
+      "id": "op-b798a6f99e",
+      "name": "ミッドナイト",
+      "rarity": 3,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%83%E3%83%89%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-b798a6f99e.webp"
+    },
+    {
+      "id": "op-1df2a8c550",
+      "name": "メランサ",
+      "rarity": 3,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B5",
+      "iconPath": "/img/operators/op-1df2a8c550.webp"
+    },
+    {
+      "id": "op-85840229d8",
+      "name": "スポット",
+      "rarity": 3,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御",
+        "治療"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-85840229d8.webp"
+    },
+    {
+      "id": "op-c06d0de626",
+      "name": "ビーグル",
+      "rarity": 3,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%82%B0%E3%83%AB",
+      "iconPath": "/img/operators/op-c06d0de626.webp"
+    },
+    {
+      "id": "op-30c133740b",
+      "name": "アドナキエル",
+      "rarity": 3,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%89%E3%83%8A%E3%82%AD%E3%82%A8%E3%83%AB",
+      "iconPath": "/img/operators/op-30c133740b.webp"
+    },
+    {
+      "id": "op-09e0ca74fc",
+      "name": "カタパルト",
+      "rarity": 3,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "範囲攻撃"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%82%BF%E3%83%91%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-09e0ca74fc.webp"
+    },
+    {
+      "id": "op-e09021ad7b",
+      "name": "クルース",
+      "rarity": 3,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B9",
+      "iconPath": "/img/operators/op-e09021ad7b.webp"
+    },
+    {
+      "id": "op-fd9190fc7d",
+      "name": "スチュワード",
+      "rarity": 3,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%81%E3%83%A5%E3%83%AF%E3%83%BC%E3%83%89",
+      "iconPath": "/img/operators/op-fd9190fc7d.webp"
+    },
+    {
+      "id": "op-f495ed1c77",
+      "name": "ラヴァ",
+      "rarity": 3,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "範囲攻撃"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A9%E3%83%B4%E3%82%A1",
+      "iconPath": "/img/operators/op-f495ed1c77.webp"
+    },
+    {
+      "id": "op-cee6d2ac8c",
+      "name": "アンセル",
+      "rarity": 3,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%82%BB%E3%83%AB",
+      "iconPath": "/img/operators/op-cee6d2ac8c.webp"
+    },
+    {
+      "id": "op-e581503420",
+      "name": "ハイビスカス",
+      "rarity": 3,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%82%A4%E3%83%93%E3%82%B9%E3%82%AB%E3%82%B9",
+      "iconPath": "/img/operators/op-e581503420.webp"
+    },
+    {
+      "id": "op-01f3d59901",
+      "name": "オーキッド",
+      "rarity": 3,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "遠距離",
+        "減速"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AA%E3%83%BC%E3%82%AD%E3%83%83%E3%83%89",
+      "iconPath": "/img/operators/op-01f3d59901.webp"
+    },
+    {
+      "id": "op-3502a4f3c7",
+      "name": "ヴィグナ",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%82%B0%E3%83%8A",
+      "iconPath": "/img/operators/op-3502a4f3c7.webp"
+    },
+    {
+      "id": "op-160339094d",
+      "name": "スカベンジャー",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%AB%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-160339094d.webp"
+    },
+    {
+      "id": "op-a39a136c08",
+      "name": "テンニンカ",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "近距離",
+        "治療",
+        "COST回復"
+      ],
+      "addedAt": "2021/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%AB",
+      "iconPath": "/img/operators/op-a39a136c08.webp"
+    },
+    {
+      "id": "op-029a79188b",
+      "name": "ビーンストーク",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "遠距離",
+        "COST回復",
+        "召喚"
+      ],
+      "addedAt": "2025/07/17",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF",
+      "iconPath": "/img/operators/op-029a79188b.webp"
+    },
+    {
+      "id": "op-0759ede580",
+      "name": "アレーン",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2024/07/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%AC%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-0759ede580.webp"
+    },
+    {
+      "id": "op-f2b20d42be",
+      "name": "ウタゲ",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2022/10/19",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%BF%E3%82%B2",
+      "iconPath": "/img/operators/op-f2b20d42be.webp"
+    },
+    {
+      "id": "op-29374ef803",
+      "name": "エステル",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "生存",
+        "範囲攻撃"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%B9%E3%83%86%E3%83%AB",
+      "iconPath": "/img/operators/op-29374ef803.webp"
+    },
+    {
+      "id": "op-2cdec724be",
+      "name": "カッター",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力",
+        "爆発力"
+      ],
+      "addedAt": "2023/01/13",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-2cdec724be.webp"
+    },
+    {
+      "id": "op-3f7030423d",
+      "name": "ジャッキー",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2025/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AD%E3%83%BC",
+      "iconPath": "/img/operators/op-3f7030423d.webp"
+    },
+    {
+      "id": "op-a0a98b8e0d",
+      "name": "ドーベルマン",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%89%E3%83%BC%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3",
+      "iconPath": "/img/operators/op-a0a98b8e0d.webp"
+    },
+    {
+      "id": "op-a1b0106e4d",
+      "name": "ビーハンター",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-a1b0106e4d.webp"
+    },
+    {
+      "id": "op-d66716073e",
+      "name": "フロストリーフ",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力",
+        "減速"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%83%AD%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%95",
+      "iconPath": "/img/operators/op-d66716073e.webp"
+    },
+    {
+      "id": "op-befd0817cf",
+      "name": "マトイマル",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%88%E3%82%A4%E3%83%9E%E3%83%AB",
+      "iconPath": "/img/operators/op-befd0817cf.webp"
+    },
+    {
+      "id": "op-cc424a91b1",
+      "name": "ムース",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A0%E3%83%BC%E3%82%B9",
+      "iconPath": "/img/operators/op-cc424a91b1.webp"
+    },
+    {
+      "id": "op-7732dcc268",
+      "name": "クオーラ",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%82%AA%E3%83%BC%E3%83%A9",
+      "iconPath": "/img/operators/op-7732dcc268.webp"
+    },
+    {
+      "id": "op-eda1b01bdf",
+      "name": "グム",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A0",
+      "iconPath": "/img/operators/op-eda1b01bdf.webp"
+    },
+    {
+      "id": "op-7e23778886",
+      "name": "バブル",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御"
+      ],
+      "addedAt": "2024/10/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%83%96%E3%83%AB",
+      "iconPath": "/img/operators/op-7e23778886.webp"
+    },
+    {
+      "id": "op-a3b5d00bd0",
+      "name": "マッターホルン",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "近距離",
+        "防御"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%83%E3%82%BF%E3%83%BC%E3%83%9B%E3%83%AB%E3%83%B3",
+      "iconPath": "/img/operators/op-a3b5d00bd0.webp"
+    },
+    {
+      "id": "op-31eadf2bbb",
+      "name": "アシッドドロップ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2024/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B7%E3%83%83%E3%83%89%E3%83%89%E3%83%AD%E3%83%83%E3%83%97",
+      "iconPath": "/img/operators/op-31eadf2bbb.webp"
+    },
+    {
+      "id": "op-8929cd1933",
+      "name": "アンブリエル",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力",
+        "減速"
+      ],
+      "addedAt": "2022/01/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%83%96%E3%83%AA%E3%82%A8%E3%83%AB",
+      "iconPath": "/img/operators/op-8929cd1933.webp"
+    },
+    {
+      "id": "op-1b2eb7f197",
+      "name": "ヴァーミル",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2021/07/13",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%9F%E3%83%AB",
+      "iconPath": "/img/operators/op-1b2eb7f197.webp"
+    },
+    {
+      "id": "op-970d2a9064",
+      "name": "ジェシカ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%82%A7%E3%82%B7%E3%82%AB",
+      "iconPath": "/img/operators/op-970d2a9064.webp"
+    },
+    {
+      "id": "op-cd83529862",
+      "name": "シラユキ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "範囲攻撃",
+        "減速"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A9%E3%83%A6%E3%82%AD",
+      "iconPath": "/img/operators/op-cd83529862.webp"
+    },
+    {
+      "id": "op-b01e45d986",
+      "name": "パインコーン",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力",
+        "範囲攻撃"
+      ],
+      "addedAt": "2025/04/24",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-b01e45d986.webp"
+    },
+    {
+      "id": "op-fac80f812d",
+      "name": "メイ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力",
+        "減速"
+      ],
+      "addedAt": "2021/09/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%82%A4",
+      "iconPath": "/img/operators/op-fac80f812d.webp"
+    },
+    {
+      "id": "op-f3d878e328",
+      "name": "メテオ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "遠距離",
+        "火力",
+        "弱化"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%86%E3%82%AA",
+      "iconPath": "/img/operators/op-f3d878e328.webp"
+    },
+    {
+      "id": "op-44725a3616",
+      "name": "インディゴ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "火力",
+        "牽制"
+      ],
+      "addedAt": "2026/07/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B4",
+      "iconPath": "/img/operators/op-44725a3616.webp"
+    },
+    {
+      "id": "op-24d240d552",
+      "name": "カシャ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "火力",
+        "牽制"
+      ],
+      "addedAt": "2023/11/07",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%82%B7%E3%83%A3",
+      "iconPath": "/img/operators/op-24d240d552.webp"
+    },
+    {
+      "id": "op-c64d7e97ea",
+      "name": "ギターノ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "範囲攻撃"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AE%E3%82%BF%E3%83%BC%E3%83%8E",
+      "iconPath": "/img/operators/op-c64d7e97ea.webp"
+    },
+    {
+      "id": "op-c0f67ba0a9",
+      "name": "グレイ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "範囲攻撃",
+        "減速"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%82%A4",
+      "iconPath": "/img/operators/op-c0f67ba0a9.webp"
+    },
+    {
+      "id": "op-711a8cd675",
+      "name": "ヘイズ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "遠距離",
+        "火力",
+        "弱化"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%98%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-711a8cd675.webp"
+    },
+    {
+      "id": "op-d7cea1066c",
+      "name": "ススーロ",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2021/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%B9%E3%83%BC%E3%83%AD",
+      "iconPath": "/img/operators/op-d7cea1066c.webp"
+    },
+    {
+      "id": "op-7eee4320c8",
+      "name": "セイリュウ",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療",
+        "支援"
+      ],
+      "addedAt": "2022/07/29",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BB%E3%82%A4%E3%83%AA%E3%83%A5%E3%82%A6",
+      "iconPath": "/img/operators/op-7eee4320c8.webp"
+    },
+    {
+      "id": "op-1ffd1604d3",
+      "name": "パフューマー",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%95%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%BC",
+      "iconPath": "/img/operators/op-1ffd1604d3.webp"
+    },
+    {
+      "id": "op-d5f3b64041",
+      "name": "ミルラ",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%AB%E3%83%A9",
+      "iconPath": "/img/operators/op-d5f3b64041.webp"
+    },
+    {
+      "id": "op-b218554580",
+      "name": "アーススピリット",
+      "rarity": 4,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "遠距離",
+        "減速"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%BC%E3%82%B9%E3%82%B9%E3%83%94%E3%83%AA%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-b218554580.webp"
+    },
+    {
+      "id": "op-17bd6754f2",
+      "name": "ポデンコ",
+      "rarity": 4,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "遠距離",
+        "治療",
+        "減速"
+      ],
+      "addedAt": "2023/07/28",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9D%E3%83%87%E3%83%B3%E3%82%B3",
+      "iconPath": "/img/operators/op-17bd6754f2.webp"
+    },
+    {
+      "id": "op-b76e09e829",
+      "name": "グラベル",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "近距離",
+        "防御",
+        "高速再配置"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A9%E3%83%99%E3%83%AB",
+      "iconPath": "/img/operators/op-b76e09e829.webp"
+    },
+    {
+      "id": "op-f9b5765e2d",
+      "name": "ジェイ",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "近距離",
+        "火力",
+        "高速再配置"
+      ],
+      "addedAt": "2024/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%82%A7%E3%82%A4",
+      "iconPath": "/img/operators/op-f9b5765e2d.webp"
+    },
+    {
+      "id": "op-25a60e5076",
+      "name": "ショウ",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "近距離",
+        "強制移動"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A7%E3%82%A6",
+      "iconPath": "/img/operators/op-25a60e5076.webp"
+    },
+    {
+      "id": "op-70c2c1e249",
+      "name": "ロープ",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "近距離",
+        "強制移動"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%BC%E3%83%97",
+      "iconPath": "/img/operators/op-70c2c1e249.webp"
+    },
+    {
+      "id": "op-f09c73ba83",
+      "name": "エリジウム",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "エリート",
+        "近距離",
+        "支援",
+        "COST回復"
+      ],
+      "addedAt": "2023/05/23",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%AA%E3%82%B8%E3%82%A6%E3%83%A0",
+      "iconPath": "/img/operators/op-f09c73ba83.webp"
+    },
+    {
+      "id": "op-09b465a656",
+      "name": "キアーベ",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "エリート",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2024/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%82%A2%E3%83%BC%E3%83%99",
+      "iconPath": "/img/operators/op-09b465a656.webp"
+    },
+    {
+      "id": "op-af3bcaa61b",
+      "name": "ズィマー",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "エリート",
+        "近距離",
+        "支援",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BA%E3%82%A3%E3%83%9E%E3%83%BC",
+      "iconPath": "/img/operators/op-af3bcaa61b.webp"
+    },
+    {
+      "id": "op-c7c9765669",
+      "name": "テキサス",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "エリート",
+        "近距離",
+        "牽制",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%AD%E3%82%B5%E3%82%B9",
+      "iconPath": "/img/operators/op-c7c9765669.webp"
+    },
+    {
+      "id": "op-c390ebe770",
+      "name": "リード",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "エリート",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2022/01/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%83%BC%E3%83%89",
+      "iconPath": "/img/operators/op-c390ebe770.webp"
+    },
+    {
+      "id": "op-36716ed2b4",
+      "name": "アカフユ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2024/04/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%AB%E3%83%95%E3%83%A6",
+      "iconPath": "/img/operators/op-36716ed2b4.webp"
+    },
+    {
+      "id": "op-7c71818942",
+      "name": "アステシア",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "火力",
+        "防御"
+      ],
+      "addedAt": "2021/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B9%E3%83%86%E3%82%B7%E3%82%A2",
+      "iconPath": "/img/operators/op-7c71818942.webp"
+    },
+    {
+      "id": "op-f9a7aa3542",
+      "name": "インドラ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%B3%E3%83%89%E3%83%A9",
+      "iconPath": "/img/operators/op-f9a7aa3542.webp"
+    },
+    {
+      "id": "op-da60cab2da",
+      "name": "エアースカーペ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "火力",
+        "範囲攻撃"
+      ],
+      "addedAt": "2023/11/07",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%A2%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%9A",
+      "iconPath": "/img/operators/op-da60cab2da.webp"
+    },
+    {
+      "id": "op-323108c47a",
+      "name": "スペクター",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "生存",
+        "範囲攻撃"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-323108c47a.webp"
+    },
+    {
+      "id": "op-d5c2459733",
+      "name": "スワイヤー",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "火力",
+        "支援"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC",
+      "iconPath": "/img/operators/op-d5c2459733.webp"
+    },
+    {
+      "id": "op-87c83715fc",
+      "name": "フリント",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2024/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%83%AA%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-87c83715fc.webp"
+    },
+    {
+      "id": "op-8c05bfa7d9",
+      "name": "ブローカ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "エリート",
+        "近距離",
+        "生存",
+        "範囲攻撃"
+      ],
+      "addedAt": "2022/01/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB",
+      "iconPath": "/img/operators/op-8c05bfa7d9.webp"
+    },
+    {
+      "id": "op-61e7e30f63",
+      "name": "アスベストス",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "エリート",
+        "近距離",
+        "火力",
+        "防御"
+      ],
+      "addedAt": "2023/05/23",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B9%E3%83%99%E3%82%B9%E3%83%88%E3%82%B9",
+      "iconPath": "/img/operators/op-61e7e30f63.webp"
+    },
+    {
+      "id": "op-632f640f47",
+      "name": "ヴァルカン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "エリート",
+        "近距離",
+        "火力",
+        "生存",
+        "防御"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%AB%E3%82%AB%E3%83%B3",
+      "iconPath": "/img/operators/op-632f640f47.webp"
+    },
+    {
+      "id": "op-6028cd93d3",
+      "name": "ウン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "エリート",
+        "近距離",
+        "防御",
+        "治療"
+      ],
+      "addedAt": "2022/04/28",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%B3",
+      "iconPath": "/img/operators/op-6028cd93d3.webp"
+    },
+    {
+      "id": "op-200b60f530",
+      "name": "クロワッサン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "エリート",
+        "近距離",
+        "防御",
+        "強制移動"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AD%E3%83%AF%E3%83%83%E3%82%B5%E3%83%B3",
+      "iconPath": "/img/operators/op-200b60f530.webp"
+    },
+    {
+      "id": "op-40f1905bd9",
+      "name": "ニアール",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "エリート",
+        "近距離",
+        "防御",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8B%E3%82%A2%E3%83%BC%E3%83%AB",
+      "iconPath": "/img/operators/op-40f1905bd9.webp"
+    },
+    {
+      "id": "op-b7f4fed04d",
+      "name": "リスカム",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "エリート",
+        "近距離",
+        "火力",
+        "防御"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%82%B9%E3%82%AB%E3%83%A0",
+      "iconPath": "/img/operators/op-b7f4fed04d.webp"
+    },
+    {
+      "id": "op-5b60d80087",
+      "name": "アオスタ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "範囲攻撃"
+      ],
+      "addedAt": "2024/10/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%AA%E3%82%B9%E3%82%BF",
+      "iconPath": "/img/operators/op-5b60d80087.webp"
+    },
+    {
+      "id": "op-c29097cc6f",
+      "name": "アズリウス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%BA%E3%83%AA%E3%82%A6%E3%82%B9",
+      "iconPath": "/img/operators/op-c29097cc6f.webp"
+    },
+    {
+      "id": "op-8b96ebcb1b",
+      "name": "アンドレアナ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力",
+        "減速"
+      ],
+      "addedAt": "2024/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%82%A2%E3%83%8A",
+      "iconPath": "/img/operators/op-8b96ebcb1b.webp"
+    },
+    {
+      "id": "op-8cb48642eb",
+      "name": "イグゼキュター",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "範囲攻撃"
+      ],
+      "addedAt": "2021/07/13",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%82%B0%E3%82%BC%E3%82%AD%E3%83%A5%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-8cb48642eb.webp"
+    },
+    {
+      "id": "op-6883546982",
+      "name": "エイプリル",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2024/07/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%A4%E3%83%97%E3%83%AA%E3%83%AB",
+      "iconPath": "/img/operators/op-6883546982.webp"
+    },
+    {
+      "id": "op-e543691262",
+      "name": "グレースロート",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2022/01/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%88",
+      "iconPath": "/img/operators/op-e543691262.webp"
+    },
+    {
+      "id": "op-034ea05dff",
+      "name": "シェーシャ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "範囲攻撃",
+        "弱化"
+      ],
+      "addedAt": "2022/10/19",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%82%A7%E3%83%BC%E3%82%B7%E3%83%A3",
+      "iconPath": "/img/operators/op-034ea05dff.webp"
+    },
+    {
+      "id": "op-a7658f6e4b",
+      "name": "トギフォンス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2026/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%88%E3%82%AE%E3%83%95%E3%82%A9%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-a7658f6e4b.webp"
+    },
+    {
+      "id": "op-d2d3ff4b6c",
+      "name": "ファイヤーウォッチ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力",
+        "爆発力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A1%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81",
+      "iconPath": "/img/operators/op-d2d3ff4b6c.webp"
+    },
+    {
+      "id": "op-b5203cc92a",
+      "name": "プラチナ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A",
+      "iconPath": "/img/operators/op-b5203cc92a.webp"
+    },
+    {
+      "id": "op-c72e121884",
+      "name": "プロヴァンス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AD%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-c72e121884.webp"
+    },
+    {
+      "id": "op-175adbb6fb",
+      "name": "メテオリーテ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "エリート",
+        "遠距離",
+        "範囲攻撃",
+        "弱化"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%86%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%86",
+      "iconPath": "/img/operators/op-175adbb6fb.webp"
+    },
+    {
+      "id": "op-50fc1bd165",
+      "name": "アイリス",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2025/07/17",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9",
+      "iconPath": "/img/operators/op-50fc1bd165.webp"
+    },
+    {
+      "id": "op-39874e6329",
+      "name": "ナイトメア",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "エリート",
+        "遠距離",
+        "火力",
+        "治療",
+        "減速"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2",
+      "iconPath": "/img/operators/op-39874e6329.webp"
+    },
+    {
+      "id": "op-484e410246",
+      "name": "ビーズワクス",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "エリート",
+        "遠距離",
+        "防御",
+        "範囲攻撃"
+      ],
+      "addedAt": "2024/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%82%BA%E3%83%AF%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-484e410246.webp"
+    },
+    {
+      "id": "op-11e19bfbef",
+      "name": "レイズ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2022/07/29",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-11e19bfbef.webp"
+    },
+    {
+      "id": "op-279a646c8c",
+      "name": "レオンハルト",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "エリート",
+        "遠距離",
+        "範囲攻撃",
+        "爆発力"
+      ],
+      "addedAt": "2023/07/28",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-279a646c8c.webp"
+    },
+    {
+      "id": "op-431ab37cc5",
+      "name": "ウィスパーレイン",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "エリート",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2025/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-431ab37cc5.webp"
+    },
+    {
+      "id": "op-bda6c62aa7",
+      "name": "サイレンス",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "エリート",
+        "遠距離",
+        "治療"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-bda6c62aa7.webp"
+    },
+    {
+      "id": "op-a78fd6f60d",
+      "name": "フィリオプシス",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "エリート",
+        "遠距離",
+        "治療",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%97%E3%82%B7%E3%82%B9",
+      "iconPath": "/img/operators/op-a78fd6f60d.webp"
+    },
+    {
+      "id": "op-611fc7f503",
+      "name": "ワルファリン",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "エリート",
+        "遠距離",
+        "治療",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AF%E3%83%AB%E3%83%95%E3%82%A1%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-611fc7f503.webp"
+    },
+    {
+      "id": "op-17a806ac64",
+      "name": "イースチナ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "エリート",
+        "遠距離",
+        "火力",
+        "減速"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%81%E3%83%8A",
+      "iconPath": "/img/operators/op-17a806ac64.webp"
+    },
+    {
+      "id": "op-d17abf9aa4",
+      "name": "グラウコス",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "エリート",
+        "遠距離",
+        "減速",
+        "牽制"
+      ],
+      "addedAt": "2021/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A9%E3%82%A6%E3%82%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-d17abf9aa4.webp"
+    },
+    {
+      "id": "op-d3c5d7d595",
+      "name": "シャマレ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "エリート",
+        "遠距離",
+        "弱化"
+      ],
+      "addedAt": "2023/01/13",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A3%E3%83%9E%E3%83%AC",
+      "iconPath": "/img/operators/op-d3c5d7d595.webp"
+    },
+    {
+      "id": "op-d2bb7b4b32",
+      "name": "ツキノギ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "エリート",
+        "遠距離",
+        "生存",
+        "支援"
+      ],
+      "addedAt": "2023/05/23",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%84%E3%82%AD%E3%83%8E%E3%82%AE",
+      "iconPath": "/img/operators/op-d2bb7b4b32.webp"
+    },
+    {
+      "id": "op-9dde888ab2",
+      "name": "プラマニクス",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "エリート",
+        "遠距離",
+        "弱化"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%A9%E3%83%9E%E3%83%8B%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-9dde888ab2.webp"
+    },
+    {
+      "id": "op-a1cdc13344",
+      "name": "メイヤー",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "エリート",
+        "遠距離",
+        "牽制",
+        "召喚"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%82%A4%E3%83%A4%E3%83%BC",
+      "iconPath": "/img/operators/op-a1cdc13344.webp"
+    },
+    {
+      "id": "op-06dd110238",
+      "name": "ウユウ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "火力",
+        "高速再配置"
+      ],
+      "addedAt": "2025/10/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%A6%E3%82%A6",
+      "iconPath": "/img/operators/op-06dd110238.webp"
+    },
+    {
+      "id": "op-7cd5579847",
+      "name": "エフイーター",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "減速",
+        "強制移動"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%95%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-7cd5579847.webp"
+    },
+    {
+      "id": "op-91ab1df0e1",
+      "name": "カフカ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "牽制",
+        "高速再配置"
+      ],
+      "addedAt": "2025/04/24",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%95%E3%82%AB",
+      "iconPath": "/img/operators/op-91ab1df0e1.webp"
+    },
+    {
+      "id": "op-48f29e3fb6",
+      "name": "キララ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2026/07/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%A9%E3%83%A9",
+      "iconPath": "/img/operators/op-48f29e3fb6.webp"
+    },
+    {
+      "id": "op-17c4fa421e",
+      "name": "クリフハート",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "火力",
+        "強制移動"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AA%E3%83%95%E3%83%8F%E3%83%BC%E3%83%88",
+      "iconPath": "/img/operators/op-17c4fa421e.webp"
+    },
+    {
+      "id": "op-dcc2365ddc",
+      "name": "マンティコア",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B3%E3%82%A2",
+      "iconPath": "/img/operators/op-dcc2365ddc.webp"
+    },
+    {
+      "id": "op-34f67a6252",
+      "name": "レッド",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "牽制",
+        "高速再配置"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%83%83%E3%83%89",
+      "iconPath": "/img/operators/op-34f67a6252.webp"
+    },
+    {
+      "id": "op-2d89b39414",
+      "name": "ワイフー",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "エリート",
+        "近距離",
+        "弱化",
+        "高速再配置"
+      ],
+      "addedAt": "2021/09/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AF%E3%82%A4%E3%83%95%E3%83%BC",
+      "iconPath": "/img/operators/op-2d89b39414.webp"
+    },
+    {
+      "id": "op-dc97af7529",
+      "name": "サガ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2025/10/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%82%AC",
+      "iconPath": "/img/operators/op-dc97af7529.webp"
+    },
+    {
+      "id": "op-5cb6675335",
+      "name": "シージ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%BC%E3%82%B8",
+      "iconPath": "/img/operators/op-5cb6675335.webp"
+    },
+    {
+      "id": "op-0412f734d3",
+      "name": "バグパイプ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "tags": [
+        "先鋒",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "COST回復"
+      ],
+      "addedAt": "2022/10/19",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%82%B0%E3%83%91%E3%82%A4%E3%83%97",
+      "iconPath": "/img/operators/op-0412f734d3.webp"
+    },
+    {
+      "id": "op-eacce585cb",
+      "name": "シルバーアッシュ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5",
+      "iconPath": "/img/operators/op-eacce585cb.webp"
+    },
+    {
+      "id": "op-7546037699",
+      "name": "スカジ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%AB%E3%82%B8",
+      "iconPath": "/img/operators/op-7546037699.webp"
+    },
+    {
+      "id": "op-b096b3820e",
+      "name": "スルト",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力"
+      ],
+      "addedAt": "2024/07/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-b096b3820e.webp"
+    },
+    {
+      "id": "op-0504c371d9",
+      "name": "ソーンズ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "防御"
+      ],
+      "addedAt": "2024/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BD%E3%83%BC%E3%83%B3%E3%82%BA",
+      "iconPath": "/img/operators/op-0504c371d9.webp"
+    },
+    {
+      "id": "op-70c9e3d638",
+      "name": "チェン",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "爆発力"
+      ],
+      "addedAt": "2020/12/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%81%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-70c9e3d638.webp"
+    },
+    {
+      "id": "op-396380a01c",
+      "name": "パラス",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "支援"
+      ],
+      "addedAt": "2026/10/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%A9%E3%82%B9",
+      "iconPath": "/img/operators/op-396380a01c.webp"
+    },
+    {
+      "id": "op-01469b4914",
+      "name": "ブレイズ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2022/01/14",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AC%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-01469b4914.webp"
+    },
+    {
+      "id": "op-9bc313494a",
+      "name": "ヘラグ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2021/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%98%E3%83%A9%E3%82%B0",
+      "iconPath": "/img/operators/op-9bc313494a.webp"
+    },
+    {
+      "id": "op-9a77ad04a2",
+      "name": "マウンテン",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "tags": [
+        "前衛",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "生存"
+      ],
+      "addedAt": "2025/04/24",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3",
+      "iconPath": "/img/operators/op-9a77ad04a2.webp"
+    },
+    {
+      "id": "op-89ab0228fd",
+      "name": "サリア",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "上級エリート",
+        "近距離",
+        "防御",
+        "治療",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%AA%E3%82%A2",
+      "iconPath": "/img/operators/op-89ab0228fd.webp"
+    },
+    {
+      "id": "op-d8022e90ac",
+      "name": "ブレミシャイン",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "防御",
+        "治療"
+      ],
+      "addedAt": "2024/10/31",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AC%E3%83%9F%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-d8022e90ac.webp"
+    },
+    {
+      "id": "op-ffa5c818ff",
+      "name": "ホシグマ",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "防御"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9B%E3%82%B7%E3%82%B0%E3%83%9E",
+      "iconPath": "/img/operators/op-ffa5c818ff.webp"
+    },
+    {
+      "id": "op-c550deb949",
+      "name": "マドロック",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "生存",
+        "防御"
+      ],
+      "addedAt": "2025/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%89%E3%83%AD%E3%83%83%E3%82%AF",
+      "iconPath": "/img/operators/op-c550deb949.webp"
+    },
+    {
+      "id": "op-6806ae12c4",
+      "name": "ユーネクテス",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "tags": [
+        "重装",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "生存",
+        "防御"
+      ],
+      "addedAt": "2024/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A6%E3%83%BC%E3%83%8D%E3%82%AF%E3%83%86%E3%82%B9",
+      "iconPath": "/img/operators/op-6806ae12c4.webp"
+    },
+    {
+      "id": "op-0d1aa06a5c",
+      "name": "アルケット",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "上級エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2025/07/17",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-0d1aa06a5c.webp"
+    },
+    {
+      "id": "op-38ac8f326d",
+      "name": "エクシア",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "上級エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%AF%E3%82%B7%E3%82%A2",
+      "iconPath": "/img/operators/op-38ac8f326d.webp"
+    },
+    {
+      "id": "op-bfe505531f",
+      "name": "シュヴァルツ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "上級エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2021/04/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A5%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%84",
+      "iconPath": "/img/operators/op-bfe505531f.webp"
+    },
+    {
+      "id": "op-091d35c414",
+      "name": "ロサ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "tags": [
+        "狙撃",
+        "上級エリート",
+        "遠距離",
+        "火力",
+        "牽制"
+      ],
+      "addedAt": "2023/07/28",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%82%B5",
+      "iconPath": "/img/operators/op-091d35c414.webp"
+    },
+    {
+      "id": "op-8df7094fc3",
+      "name": "イフリータ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "上級エリート",
+        "遠距離",
+        "範囲攻撃",
+        "弱化"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BF",
+      "iconPath": "/img/operators/op-8df7094fc3.webp"
+    },
+    {
+      "id": "op-d080b0a1b3",
+      "name": "カーネリアン",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "上級エリート",
+        "遠距離",
+        "防御",
+        "範囲攻撃"
+      ],
+      "addedAt": "2026/07/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3",
+      "iconPath": "/img/operators/op-d080b0a1b3.webp"
+    },
+    {
+      "id": "op-8ac3df9d61",
+      "name": "ケオベ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "上級エリート",
+        "遠距離",
+        "火力",
+        "牽制"
+      ],
+      "addedAt": "2022/07/29",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%82%AA%E3%83%99",
+      "iconPath": "/img/operators/op-8ac3df9d61.webp"
+    },
+    {
+      "id": "op-8c591cc143",
+      "name": "パッセンジャー",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "上級エリート",
+        "遠距離",
+        "火力"
+      ],
+      "addedAt": "2026/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-8c591cc143.webp"
+    },
+    {
+      "id": "op-922b4a0457",
+      "name": "モスティマ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "tags": [
+        "術師",
+        "上級エリート",
+        "遠距離",
+        "支援",
+        "範囲攻撃",
+        "牽制"
+      ],
+      "addedAt": "2021/09/30",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%9E",
+      "iconPath": "/img/operators/op-922b4a0457.webp"
+    },
+    {
+      "id": "op-fd13787379",
+      "name": "ケルシー",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "上級エリート",
+        "遠距離",
+        "治療",
+        "召喚"
+      ],
+      "addedAt": "2024/04/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%83%AB%E3%82%B7%E3%83%BC",
+      "iconPath": "/img/operators/op-fd13787379.webp"
+    },
+    {
+      "id": "op-0aef67d378",
+      "name": "シャイニング",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "上級エリート",
+        "遠距離",
+        "治療",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0",
+      "iconPath": "/img/operators/op-0aef67d378.webp"
+    },
+    {
+      "id": "op-2d2011a42d",
+      "name": "ナイチンゲール",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "tags": [
+        "医療",
+        "上級エリート",
+        "遠距離",
+        "治療",
+        "支援"
+      ],
+      "addedAt": "2020/01/16",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8A%E3%82%A4%E3%83%81%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%AB",
+      "iconPath": "/img/operators/op-2d2011a42d.webp"
+    },
+    {
+      "id": "op-cc433bc1e1",
+      "name": "スズラン",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "上級エリート",
+        "遠距離",
+        "火力",
+        "支援",
+        "減速"
+      ],
+      "addedAt": "2023/11/07",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%BA%E3%83%A9%E3%83%B3",
+      "iconPath": "/img/operators/op-cc433bc1e1.webp"
+    },
+    {
+      "id": "op-c4e21e177a",
+      "name": "マゼラン",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "tags": [
+        "補助",
+        "上級エリート",
+        "遠距離",
+        "火力",
+        "支援",
+        "減速"
+      ],
+      "addedAt": "2021/07/13",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%82%BC%E3%83%A9%E3%83%B3",
+      "iconPath": "/img/operators/op-c4e21e177a.webp"
+    },
+    {
+      "id": "op-f49423c7fc",
+      "name": "ア",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "上級エリート",
+        "遠距離",
+        "火力",
+        "支援"
+      ],
+      "addedAt": "2022/04/28",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2",
+      "iconPath": "/img/operators/op-f49423c7fc.webp"
+    },
+    {
+      "id": "op-45a4866b97",
+      "name": "ウィーディ",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "牽制",
+        "強制移動"
+      ],
+      "addedAt": "2023/05/23",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%87%E3%82%A3",
+      "iconPath": "/img/operators/op-45a4866b97.webp"
+    },
+    {
+      "id": "op-2b50bf340c",
+      "name": "ファントム",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "tags": [
+        "特殊",
+        "上級エリート",
+        "近距離",
+        "火力",
+        "牽制",
+        "高速再配置"
+      ],
+      "addedAt": "2023/01/13",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0",
+      "iconPath": "/img/operators/op-2b50bf340c.webp"
+    }
+  ]
+}

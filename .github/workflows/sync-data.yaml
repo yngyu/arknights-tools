@@ -1,0 +1,77 @@
+name: Sync Data
+
+on:
+  schedule:
+    # Daily at 16:00 JST (07:00 UTC)
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  packages: write
+
+jobs:
+  sync:
+    name: Sync operators, recruitment & base data
+    runs-on: ubuntu-latest
+    outputs:
+      updated: ${{ steps.commit.outputs.updated }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: pnpm
+
+      - name: Restore operator icons cache
+        uses: actions/cache/restore@v6
+        with:
+          path: public/img/operators
+          key: operator-icons-${{ hashFiles('public/data/operators.json') }}
+          restore-keys: |
+            operator-icons-
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Sync operator data & icons
+        run: pnpm run sync-data
+
+      - name: Commit and push if changed
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain public/data)" ]; then
+            echo "No data changes detected."
+            echo "updated=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          git commit -m "chore(data): sync operator, recruitment & base data"
+          git push
+          echo "updated=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    name: Rebuild container image after data update
+    needs: sync
+    if: needs.sync.outputs.updated == 'true'
+    uses: ./.github/workflows/deploy.yaml
+    with:
+      ref: ${{ needs.sync.outputs.sha }}
+    permissions:
+      contents: read
+      packages: write

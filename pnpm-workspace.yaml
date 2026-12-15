@@ -1,0 +1,6 @@
+packages:
+  - "."
+allowBuilds:
+  esbuild: true
+  sharp: true
+  tesseract.js: false

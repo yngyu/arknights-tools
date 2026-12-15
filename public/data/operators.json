@@ -1,0 +1,3786 @@
+{
+  "sourceUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7",
+  "operatorCount": 420,
+  "operators": [
+    {
+      "id": "op-3a5be3b5d7",
+      "name": "イネス",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "偵察兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%8D%E3%82%B9",
+      "iconPath": "/img/operators/op-3a5be3b5d7.webp"
+    },
+    {
+      "id": "op-d38a424212",
+      "name": "ヴィジェル",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%AB",
+      "iconPath": "/img/operators/op-d38a424212.webp"
+    },
+    {
+      "id": "op-50d56b0298",
+      "name": "ウルピスフォリア",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%AB%E3%83%94%E3%82%B9%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+      "iconPath": "/img/operators/op-50d56b0298.webp"
+    },
+    {
+      "id": "op-6f2e9514e9",
+      "name": "クロージャ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%A3",
+      "iconPath": "/img/operators/op-6f2e9514e9.webp"
+    },
+    {
+      "id": "op-f73c0c7b57",
+      "name": "サイラッハ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "旗手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%82%A4%E3%83%A9%E3%83%83%E3%83%8F",
+      "iconPath": "/img/operators/op-f73c0c7b57.webp"
+    },
+    {
+      "id": "op-dc97af7529",
+      "name": "サガ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%82%AC",
+      "iconPath": "/img/operators/op-dc97af7529.webp"
+    },
+    {
+      "id": "op-5cb6675335",
+      "name": "シージ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%BC%E3%82%B8",
+      "iconPath": "/img/operators/op-5cb6675335.webp"
+    },
+    {
+      "id": "op-0412f734d3",
+      "name": "バグパイプ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%82%B0%E3%83%91%E3%82%A4%E3%83%97",
+      "iconPath": "/img/operators/op-0412f734d3.webp"
+    },
+    {
+      "id": "op-8b8f15c966",
+      "name": "フレイムテイル",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0%E3%83%86%E3%82%A4%E3%83%AB",
+      "iconPath": "/img/operators/op-8b8f15c966.webp"
+    },
+    {
+      "id": "op-8774718395",
+      "name": "ミュルジス",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%A5%E3%83%AB%E3%82%B8%E3%82%B9",
+      "iconPath": "/img/operators/op-8774718395.webp"
+    },
+    {
+      "id": "op-8e87ffc73c",
+      "name": "凛御シルバーアッシュ",
+      "rarity": 6,
+      "operatorClass": "先鋒",
+      "subClass": "策士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E5%87%9B%E5%BE%A1%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5",
+      "iconPath": "/img/operators/op-8e87ffc73c.webp"
+    },
+    {
+      "id": "op-b4a97e0734",
+      "name": "アイリーニ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "剣豪",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%BC%E3%83%8B",
+      "iconPath": "/img/operators/op-b4a97e0734.webp"
+    },
+    {
+      "id": "op-595deace41",
+      "name": "ヴィーナ・ヴィクトリア",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%83%BB%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AA%E3%82%A2",
+      "iconPath": "/img/operators/op-595deace41.webp"
+    },
+    {
+      "id": "op-21665aee24",
+      "name": "ヴィヴィアナ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%8A",
+      "iconPath": "/img/operators/op-21665aee24.webp"
+    },
+    {
+      "id": "op-cf613babfb",
+      "name": "ウルピアヌス",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "重剣士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%AB%E3%83%94%E3%82%A2%E3%83%8C%E3%82%B9",
+      "iconPath": "/img/operators/op-cf613babfb.webp"
+    },
+    {
+      "id": "op-8670d5c7de",
+      "name": "エンテレケイア",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "鎌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%B3%E3%83%86%E3%83%AC%E3%82%B1%E3%82%A4%E3%82%A2",
+      "iconPath": "/img/operators/op-8670d5c7de.webp"
+    },
+    {
+      "id": "op-eacce585cb",
+      "name": "シルバーアッシュ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5",
+      "iconPath": "/img/operators/op-eacce585cb.webp"
+    },
+    {
+      "id": "op-249c07562d",
+      "name": "ズオ・ラウ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "武者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BA%E3%82%AA%E3%83%BB%E3%83%A9%E3%82%A6",
+      "iconPath": "/img/operators/op-249c07562d.webp"
+    },
+    {
+      "id": "op-7546037699",
+      "name": "スカジ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%AB%E3%82%B8",
+      "iconPath": "/img/operators/op-7546037699.webp"
+    },
+    {
+      "id": "op-b096b3820e",
+      "name": "スルト",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-b096b3820e.webp"
+    },
+    {
+      "id": "op-0504c371d9",
+      "name": "ソーンズ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BD%E3%83%BC%E3%83%B3%E3%82%BA",
+      "iconPath": "/img/operators/op-0504c371d9.webp"
+    },
+    {
+      "id": "op-70c9e3d638",
+      "name": "チェン",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "剣豪",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%81%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-70c9e3d638.webp"
+    },
+    {
+      "id": "op-1d8365bd41",
+      "name": "チューバイ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%81%E3%83%A5%E3%83%BC%E3%83%90%E3%82%A4",
+      "iconPath": "/img/operators/op-1d8365bd41.webp"
+    },
+    {
+      "id": "op-98be670e52",
+      "name": "チョンユエ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%81%E3%83%A7%E3%83%B3%E3%83%A6%E3%82%A8",
+      "iconPath": "/img/operators/op-98be670e52.webp"
+    },
+    {
+      "id": "op-14bafefb4b",
+      "name": "デーゲンブレヒャー",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "剣豪",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%87%E3%83%BC%E3%82%B2%E3%83%B3%E3%83%96%E3%83%AC%E3%83%92%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-14bafefb4b.webp"
+    },
+    {
+      "id": "op-396380a01c",
+      "name": "パラス",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "教官",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%A9%E3%82%B9",
+      "iconPath": "/img/operators/op-396380a01c.webp"
+    },
+    {
+      "id": "op-01469b4914",
+      "name": "ブレイズ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AC%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-01469b4914.webp"
+    },
+    {
+      "id": "op-fae2fbf1a2",
+      "name": "ベッローネ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%99%E3%83%83%E3%83%AD%E3%83%BC%E3%83%8D",
+      "iconPath": "/img/operators/op-fae2fbf1a2.webp"
+    },
+    {
+      "id": "op-eda5046082",
+      "name": "ヘドリー",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "重剣士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%98%E3%83%89%E3%83%AA%E3%83%BC",
+      "iconPath": "/img/operators/op-eda5046082.webp"
+    },
+    {
+      "id": "op-ab8a11ee14",
+      "name": "ペペ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "槌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9A%E3%83%9A",
+      "iconPath": "/img/operators/op-ab8a11ee14.webp"
+    },
+    {
+      "id": "op-9bc313494a",
+      "name": "ヘラグ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "武者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%98%E3%83%A9%E3%82%B0",
+      "iconPath": "/img/operators/op-9bc313494a.webp"
+    },
+    {
+      "id": "op-9a77ad04a2",
+      "name": "マウンテン",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3",
+      "iconPath": "/img/operators/op-9a77ad04a2.webp"
+    },
+    {
+      "id": "op-05c1c9ac76",
+      "name": "ムリナール",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "解放者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A0%E3%83%AA%E3%83%8A%E3%83%BC%E3%83%AB",
+      "iconPath": "/img/operators/op-05c1c9ac76.webp"
+    },
+    {
+      "id": "op-d379c24922",
+      "name": "レッシング",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0",
+      "iconPath": "/img/operators/op-d379c24922.webp"
+    },
+    {
+      "id": "op-a58b43548c",
+      "name": "司霆レイズ",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "解放者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E5%8F%B8%E9%9C%86%E3%83%AC%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-a58b43548c.webp"
+    },
+    {
+      "id": "op-41ddfe691a",
+      "name": "聖約イグゼキュター",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "鎌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%81%96%E7%B4%84%E3%82%A4%E3%82%B0%E3%82%BC%E3%82%AD%E3%83%A5%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-41ddfe691a.webp"
+    },
+    {
+      "id": "op-0c51ad7908",
+      "name": "赤刃明霄チェン",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%B5%A4%E5%88%83%E6%98%8E%E9%9C%84%E3%83%81%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-0c51ad7908.webp"
+    },
+    {
+      "id": "op-3b301f83dc",
+      "name": "怒潮ズィマー",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "槌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%80%92%E6%BD%AE%E3%82%BA%E3%82%A3%E3%83%9E%E3%83%BC",
+      "iconPath": "/img/operators/op-3b301f83dc.webp"
+    },
+    {
+      "id": "op-c93ff60cca",
+      "name": "百錬ガヴィル",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%99%BE%E9%8C%AC%E3%82%AC%E3%83%B4%E3%82%A3%E3%83%AB",
+      "iconPath": "/img/operators/op-c93ff60cca.webp"
+    },
+    {
+      "id": "op-d9f902530f",
+      "name": "豊川祥子",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%B1%8A%E5%B7%9D%E7%A5%A5%E5%AD%90",
+      "iconPath": "/img/operators/op-d9f902530f.webp"
+    },
+    {
+      "id": "op-4106b26fc1",
+      "name": "耀騎士ニアール",
+      "rarity": 6,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%80%80%E9%A8%8E%E5%A3%AB%E3%83%8B%E3%82%A2%E3%83%BC%E3%83%AB",
+      "iconPath": "/img/operators/op-4106b26fc1.webp"
+    },
+    {
+      "id": "op-89ab0228fd",
+      "name": "サリア",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%AA%E3%82%A2",
+      "iconPath": "/img/operators/op-89ab0228fd.webp"
+    },
+    {
+      "id": "op-8eccb2cff3",
+      "name": "サンクタ・ミキサー",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "哨戒衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%B3%E3%82%AF%E3%82%BF%E3%83%BB%E3%83%9F%E3%82%AD%E3%82%B5%E3%83%BC",
+      "iconPath": "/img/operators/op-8eccb2cff3.webp"
+    },
+    {
+      "id": "op-0f96ecf992",
+      "name": "シュウ",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A5%E3%82%A6",
+      "iconPath": "/img/operators/op-0f96ecf992.webp"
+    },
+    {
+      "id": "op-fe94de5f98",
+      "name": "ニェン",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8B%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-fe94de5f98.webp"
+    },
+    {
+      "id": "op-d8022e90ac",
+      "name": "ブレミシャイン",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AC%E3%83%9F%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-d8022e90ac.webp"
+    },
+    {
+      "id": "op-b75ca5e99e",
+      "name": "ペナンス",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "破壊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9A%E3%83%8A%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-b75ca5e99e.webp"
+    },
+    {
+      "id": "op-ffa5c818ff",
+      "name": "ホシグマ",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9B%E3%82%B7%E3%82%B0%E3%83%9E",
+      "iconPath": "/img/operators/op-ffa5c818ff.webp"
+    },
+    {
+      "id": "op-30f13bdc5e",
+      "name": "ホルン",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "堅城砲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9B%E3%83%AB%E3%83%B3",
+      "iconPath": "/img/operators/op-30f13bdc5e.webp"
+    },
+    {
+      "id": "op-c550deb949",
+      "name": "マドロック",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "破壊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%89%E3%83%AD%E3%83%83%E3%82%AF",
+      "iconPath": "/img/operators/op-c550deb949.webp"
+    },
+    {
+      "id": "op-40d7e6ea83",
+      "name": "ユー",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "本源衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A6%E3%83%BC",
+      "iconPath": "/img/operators/op-40d7e6ea83.webp"
+    },
+    {
+      "id": "op-6806ae12c4",
+      "name": "ユーネクテス",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "決闘者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A6%E3%83%BC%E3%83%8D%E3%82%AF%E3%83%86%E3%82%B9",
+      "iconPath": "/img/operators/op-6806ae12c4.webp"
+    },
+    {
+      "id": "op-5c6714690e",
+      "name": "斬業ホシグマ",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "術技衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%96%AC%E6%A5%AD%E3%83%9B%E3%82%B7%E3%82%B0%E3%83%9E",
+      "iconPath": "/img/operators/op-5c6714690e.webp"
+    },
+    {
+      "id": "op-6f0bcae9c5",
+      "name": "滌火ジェシカ",
+      "rarity": 6,
+      "operatorClass": "重装",
+      "subClass": "哨戒衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%BB%8C%E7%81%AB%E3%82%B8%E3%82%A7%E3%82%B7%E3%82%AB",
+      "iconPath": "/img/operators/op-6f0bcae9c5.webp"
+    },
+    {
+      "id": "ash-bda94d",
+      "name": "Ash",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?Ash",
+      "iconPath": "/img/operators/ash-bda94d.webp"
+    },
+    {
+      "id": "w-a5a0b5",
+      "name": "W",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?W(%E3%83%97%E3%83%AC%E3%82%A4%E3%82%A2%E3%83%96%E3%83%AB)",
+      "iconPath": "/img/operators/w-a5a0b5.webp"
+    },
+    {
+      "id": "op-0d1aa06a5c",
+      "name": "アルケット",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-0d1aa06a5c.webp"
+    },
+    {
+      "id": "op-3f437222e6",
+      "name": "ウィシャデル",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "投擲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%87%E3%83%AB",
+      "iconPath": "/img/operators/op-3f437222e6.webp"
+    },
+    {
+      "id": "op-38ac8f326d",
+      "name": "エクシア",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%AF%E3%82%B7%E3%82%A2",
+      "iconPath": "/img/operators/op-38ac8f326d.webp"
+    },
+    {
+      "id": "op-bfe505531f",
+      "name": "シュヴァルツ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "精密射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A5%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%84",
+      "iconPath": "/img/operators/op-bfe505531f.webp"
+    },
+    {
+      "id": "op-4c0f681d55",
+      "name": "ティフォン",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "破城射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%B3",
+      "iconPath": "/img/operators/op-4c0f681d55.webp"
+    },
+    {
+      "id": "op-ea4924dc38",
+      "name": "ナラントゥヤ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "旋輪射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8A%E3%83%A9%E3%83%B3%E3%83%88%E3%82%A5%E3%83%A4",
+      "iconPath": "/img/operators/op-ea4924dc38.webp"
+    },
+    {
+      "id": "op-8d34876eb9",
+      "name": "パゼオンカ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "精密射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%82%BC%E3%82%AA%E3%83%B3%E3%82%AB",
+      "iconPath": "/img/operators/op-8d34876eb9.webp"
+    },
+    {
+      "id": "op-c5f156af40",
+      "name": "ファートゥース",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "戦術射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A1%E3%83%BC%E3%83%88%E3%82%A5%E3%83%BC%E3%82%B9",
+      "iconPath": "/img/operators/op-c5f156af40.webp"
+    },
+    {
+      "id": "op-ad6a05edb0",
+      "name": "フィアメッタ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A3%E3%82%A2%E3%83%A1%E3%83%83%E3%82%BF",
+      "iconPath": "/img/operators/op-ad6a05edb0.webp"
+    },
+    {
+      "id": "op-7faf5c4e05",
+      "name": "レイ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "狩人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%A4",
+      "iconPath": "/img/operators/op-7faf5c4e05.webp"
+    },
+    {
+      "id": "op-540714b018",
+      "name": "レミュアン",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "戦術射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%83%9F%E3%83%A5%E3%82%A2%E3%83%B3",
+      "iconPath": "/img/operators/op-540714b018.webp"
+    },
+    {
+      "id": "op-091d35c414",
+      "name": "ロサ",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "破城射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%82%B5",
+      "iconPath": "/img/operators/op-091d35c414.webp"
+    },
+    {
+      "id": "op-939e4b6f35",
+      "name": "ロスモンティス",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "投擲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%82%B9%E3%83%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9",
+      "iconPath": "/img/operators/op-939e4b6f35.webp"
+    },
+    {
+      "id": "op-9e80322fe8",
+      "name": "焔狐竜オーキッド",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "精密射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%84%94%E7%8B%90%E7%AB%9C%E3%82%AA%E3%83%BC%E3%82%AD%E3%83%83%E3%83%89",
+      "iconPath": "/img/operators/op-9e80322fe8.webp"
+    },
+    {
+      "id": "op-602c1e1ae4",
+      "name": "遊龍チェン",
+      "rarity": 6,
+      "operatorClass": "狙撃",
+      "subClass": "散弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E9%81%8A%E9%BE%8D%E3%83%81%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-602c1e1ae4.webp"
+    },
+    {
+      "id": "op-8df7094fc3",
+      "name": "イフリータ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "爆撃術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BF",
+      "iconPath": "/img/operators/op-8df7094fc3.webp"
+    },
+    {
+      "id": "op-14188d3e59",
+      "name": "ヴィイ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "秘術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%82%A4",
+      "iconPath": "/img/operators/op-14188d3e59.webp"
+    },
+    {
+      "id": "op-3be2136347",
+      "name": "エイヤフィヤトラ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%A4%E3%83%A4%E3%83%95%E3%82%A3%E3%83%A4%E3%83%88%E3%83%A9",
+      "iconPath": "/img/operators/op-3be2136347.webp"
+    },
+    {
+      "id": "op-445fad8cad",
+      "name": "エーベンホルツ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "秘術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%BC%E3%83%99%E3%83%B3%E3%83%9B%E3%83%AB%E3%83%84",
+      "iconPath": "/img/operators/op-445fad8cad.webp"
+    },
+    {
+      "id": "op-d080b0a1b3",
+      "name": "カーネリアン",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "法陣術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3",
+      "iconPath": "/img/operators/op-d080b0a1b3.webp"
+    },
+    {
+      "id": "op-8ac3df9d61",
+      "name": "ケオベ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%82%AA%E3%83%99",
+      "iconPath": "/img/operators/op-8ac3df9d61.webp"
+    },
+    {
+      "id": "op-adc8e392a2",
+      "name": "ゴールデングロー",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "操機術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%82%B0%E3%83%AD%E3%83%BC",
+      "iconPath": "/img/operators/op-adc8e392a2.webp"
+    },
+    {
+      "id": "op-ca64d7d707",
+      "name": "シー",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%BC",
+      "iconPath": "/img/operators/op-ca64d7d707.webp"
+    },
+    {
+      "id": "op-c053a70f97",
+      "name": "ニンフ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "本源術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8B%E3%83%B3%E3%83%95",
+      "iconPath": "/img/operators/op-c053a70f97.webp"
+    },
+    {
+      "id": "op-262f023fec",
+      "name": "ネクラス",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "創霊術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8D%E3%82%AF%E3%83%A9%E3%82%B9",
+      "iconPath": "/img/operators/op-262f023fec.webp"
+    },
+    {
+      "id": "op-8c591cc143",
+      "name": "パッセンジャー",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "連鎖術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-8c591cc143.webp"
+    },
+    {
+      "id": "op-29479e5a99",
+      "name": "ホルハイヤ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9B%E3%83%AB%E3%83%8F%E3%82%A4%E3%83%A4",
+      "iconPath": "/img/operators/op-29479e5a99.webp"
+    },
+    {
+      "id": "op-32f1b5c897",
+      "name": "マルシル",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%AB%E3%82%B7%E3%83%AB",
+      "iconPath": "/img/operators/op-32f1b5c897.webp"
+    },
+    {
+      "id": "op-caedd3d14d",
+      "name": "マントラ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "本源術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9",
+      "iconPath": "/img/operators/op-caedd3d14d.webp"
+    },
+    {
+      "id": "op-922b4a0457",
+      "name": "モスティマ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%9E",
+      "iconPath": "/img/operators/op-922b4a0457.webp"
+    },
+    {
+      "id": "op-d8e045dc7d",
+      "name": "リン",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "法陣術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-d8e045dc7d.webp"
+    },
+    {
+      "id": "op-539973d146",
+      "name": "ロゴス",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%82%B4%E3%82%B9",
+      "iconPath": "/img/operators/op-539973d146.webp"
+    },
+    {
+      "id": "op-e20e624a23",
+      "name": "荒蕪ラップランド",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "操機術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%8D%92%E8%95%AA%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%B3%E3%83%89",
+      "iconPath": "/img/operators/op-e20e624a23.webp"
+    },
+    {
+      "id": "op-9efabb00f1",
+      "name": "聖聆プラマニクス",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "法陣術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%81%96%E8%81%86%E3%83%97%E3%83%A9%E3%83%9E%E3%83%8B%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-9efabb00f1.webp"
+    },
+    {
+      "id": "op-2cad6eebc1",
+      "name": "熾炎ブレイズ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "本源術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%86%BE%E7%82%8E%E3%83%96%E3%83%AC%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-2cad6eebc1.webp"
+    },
+    {
+      "id": "mon3tr-6d72ff",
+      "name": "Mon3tr",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "連鎖癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?Mon3tr",
+      "iconPath": "/img/operators/mon3tr-6d72ff.webp"
+    },
+    {
+      "id": "op-fd13787379",
+      "name": "ケルシー",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%83%AB%E3%82%B7%E3%83%BC",
+      "iconPath": "/img/operators/op-fd13787379.webp"
+    },
+    {
+      "id": "op-ef7745f499",
+      "name": "ケルシー・エスペランタ",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "空癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%82%BF",
+      "iconPath": "/img/operators/op-ef7745f499.webp"
+    },
+    {
+      "id": "op-0aef67d378",
+      "name": "シャイニング",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0",
+      "iconPath": "/img/operators/op-0aef67d378.webp"
+    },
+    {
+      "id": "op-81a741e0c3",
+      "name": "ティティ",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "呪癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%A3%E3%83%86%E3%82%A3",
+      "iconPath": "/img/operators/op-81a741e0c3.webp"
+    },
+    {
+      "id": "op-2d2011a42d",
+      "name": "ナイチンゲール",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "群癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8A%E3%82%A4%E3%83%81%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%AB",
+      "iconPath": "/img/operators/op-2d2011a42d.webp"
+    },
+    {
+      "id": "op-9fc5fefd8b",
+      "name": "ルーメン",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "療養師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3",
+      "iconPath": "/img/operators/op-9fc5fefd8b.webp"
+    },
+    {
+      "id": "op-02cb089c54",
+      "name": "焔影リード",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "呪癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%84%94%E5%BD%B1%E3%83%AA%E3%83%BC%E3%83%89",
+      "iconPath": "/img/operators/op-02cb089c54.webp"
+    },
+    {
+      "id": "op-d2991af68e",
+      "name": "純燼エイヤフィヤトラ",
+      "rarity": 6,
+      "operatorClass": "医療",
+      "subClass": "放浪医",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%B4%94%E7%87%BC%E3%82%A8%E3%82%A4%E3%83%A4%E3%83%95%E3%82%A3%E3%83%A4%E3%83%88%E3%83%A9",
+      "iconPath": "/img/operators/op-d2991af68e.webp"
+    },
+    {
+      "id": "op-99885b445d",
+      "name": "アンジェリーナ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AA%E3%83%BC%E3%83%8A",
+      "iconPath": "/img/operators/op-99885b445d.webp"
+    },
+    {
+      "id": "op-5060ec49f0",
+      "name": "ヴィルトゥオーサ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "祭儀師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%88%E3%82%A5%E3%82%AA%E3%83%BC%E3%82%B5",
+      "iconPath": "/img/operators/op-5060ec49f0.webp"
+    },
+    {
+      "id": "op-c0fca013c3",
+      "name": "シヴィライト・エテルナ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "吟遊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%B4%E3%82%A3%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%82%A8%E3%83%86%E3%83%AB%E3%83%8A",
+      "iconPath": "/img/operators/op-c0fca013c3.webp"
+    },
+    {
+      "id": "op-cc433bc1e1",
+      "name": "スズラン",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%BA%E3%83%A9%E3%83%B3",
+      "iconPath": "/img/operators/op-cc433bc1e1.webp"
+    },
+    {
+      "id": "op-e4ab2162c9",
+      "name": "ステインレス",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "工匠",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%86%E3%82%A4%E3%83%B3%E3%83%AC%E3%82%B9",
+      "iconPath": "/img/operators/op-e4ab2162c9.webp"
+    },
+    {
+      "id": "op-f66631cb2b",
+      "name": "トラゴーディア",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "祭儀師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%88%E3%83%A9%E3%82%B4%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A2",
+      "iconPath": "/img/operators/op-f66631cb2b.webp"
+    },
+    {
+      "id": "op-3f99025286",
+      "name": "ナスティ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "工匠",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8A%E3%82%B9%E3%83%86%E3%82%A3",
+      "iconPath": "/img/operators/op-3f99025286.webp"
+    },
+    {
+      "id": "op-7ed2711465",
+      "name": "ノーシス",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "呪詛師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8E%E3%83%BC%E3%82%B7%E3%82%B9",
+      "iconPath": "/img/operators/op-7ed2711465.webp"
+    },
+    {
+      "id": "op-5c2c5b74f6",
+      "name": "ハルカ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%83%AB%E3%82%AB",
+      "iconPath": "/img/operators/op-5c2c5b74f6.webp"
+    },
+    {
+      "id": "op-c4e21e177a",
+      "name": "マゼラン",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%82%BC%E3%83%A9%E3%83%B3",
+      "iconPath": "/img/operators/op-c4e21e177a.webp"
+    },
+    {
+      "id": "op-b57001b390",
+      "name": "リィン",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%82%A3%E3%83%B3",
+      "iconPath": "/img/operators/op-b57001b390.webp"
+    },
+    {
+      "id": "op-8aa14d6236",
+      "name": "レイディアン",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3",
+      "iconPath": "/img/operators/op-8aa14d6236.webp"
+    },
+    {
+      "id": "op-15841c6211",
+      "name": "濁心スカジ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "吟遊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%BF%81%E5%BF%83%E3%82%B9%E3%82%AB%E3%82%B8",
+      "iconPath": "/img/operators/op-15841c6211.webp"
+    },
+    {
+      "id": "op-6bee7e08fe",
+      "name": "淬羽サイレンス",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%B7%AC%E7%BE%BD%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-6bee7e08fe.webp"
+    },
+    {
+      "id": "op-0e6bbbbf8a",
+      "name": "溯光アステジーニ",
+      "rarity": 6,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%BA%AF%E5%85%89%E3%82%A2%E3%82%B9%E3%83%86%E3%82%B8%E3%83%BC%E3%83%8B",
+      "iconPath": "/img/operators/op-0e6bbbbf8a.webp"
+    },
+    {
+      "id": "ela-e65b73",
+      "name": "Ela",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "罠師",
+      "wikiUrl": "https://arknights.wikiru.jp/?Ela",
+      "iconPath": "/img/operators/ela-e65b73.webp"
+    },
+    {
+      "id": "op-f49423c7fc",
+      "name": "ア",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "鬼才",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2",
+      "iconPath": "/img/operators/op-f49423c7fc.webp"
+    },
+    {
+      "id": "op-62ef6d8263",
+      "name": "アスカロン",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "潜伏者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B9%E3%82%AB%E3%83%AD%E3%83%B3",
+      "iconPath": "/img/operators/op-62ef6d8263.webp"
+    },
+    {
+      "id": "op-771784cf4b",
+      "name": "ウァン",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "罠師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A1%E3%83%B3",
+      "iconPath": "/img/operators/op-771784cf4b.webp"
+    },
+    {
+      "id": "op-45a4866b97",
+      "name": "ウィーディ",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "推撃手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%87%E3%82%A3",
+      "iconPath": "/img/operators/op-45a4866b97.webp"
+    },
+    {
+      "id": "r-59458f",
+      "name": "キリンRヤトウ",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%AA%E3%83%B3R%E3%83%A4%E3%83%88%E3%82%A6",
+      "iconPath": "/img/operators/r-59458f.webp"
+    },
+    {
+      "id": "op-2fd23c2a85",
+      "name": "クラウンスレイヤー",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC",
+      "iconPath": "/img/operators/op-2fd23c2a85.webp"
+    },
+    {
+      "id": "op-2384ca008f",
+      "name": "グレイディーア",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "鉤縄師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%82%A4%E3%83%87%E3%82%A3%E3%83%BC%E3%82%A2",
+      "iconPath": "/img/operators/op-2384ca008f.webp"
+    },
+    {
+      "id": "op-7a09861562",
+      "name": "ドロシー",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "罠師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%89%E3%83%AD%E3%82%B7%E3%83%BC",
+      "iconPath": "/img/operators/op-7a09861562.webp"
+    },
+    {
+      "id": "op-2b50bf340c",
+      "name": "ファントム",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0",
+      "iconPath": "/img/operators/op-2b50bf340c.webp"
+    },
+    {
+      "id": "op-ba4f4b2724",
+      "name": "ミヅキ",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "潜伏者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%85%E3%82%AD",
+      "iconPath": "/img/operators/op-ba4f4b2724.webp"
+    },
+    {
+      "id": "op-2bbcc42dc6",
+      "name": "リー",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "行商人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%83%BC",
+      "iconPath": "/img/operators/op-2bbcc42dc6.webp"
+    },
+    {
+      "id": "op-55d2b122ab",
+      "name": "引星ソーンズ",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "錬金士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E5%BC%95%E6%98%9F%E3%82%BD%E3%83%BC%E3%83%B3%E3%82%BA",
+      "iconPath": "/img/operators/op-55d2b122ab.webp"
+    },
+    {
+      "id": "op-e360221cde",
+      "name": "帰溟スペクター",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "傀儡師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E5%B8%B0%E6%BA%9F%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-e360221cde.webp"
+    },
+    {
+      "id": "op-274b75c9ed",
+      "name": "血掟テキサス",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%A1%80%E6%8E%9F%E3%83%86%E3%82%AD%E3%82%B5%E3%82%B9",
+      "iconPath": "/img/operators/op-274b75c9ed.webp"
+    },
+    {
+      "id": "op-94dcfb8f40",
+      "name": "新約エクシア",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "鬼才",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%96%B0%E7%B4%84%E3%82%A8%E3%82%AF%E3%82%B7%E3%82%A2",
+      "iconPath": "/img/operators/op-94dcfb8f40.webp"
+    },
+    {
+      "id": "op-9397188166",
+      "name": "琳琅スワイヤー",
+      "rarity": 6,
+      "operatorClass": "特殊",
+      "subClass": "行商人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%90%B3%E7%90%85%E3%82%B9%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC",
+      "iconPath": "/img/operators/op-9397188166.webp"
+    },
+    {
+      "id": "op-f09c73ba83",
+      "name": "エリジウム",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "旗手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%AA%E3%82%B8%E3%82%A6%E3%83%A0",
+      "iconPath": "/img/operators/op-f09c73ba83.webp"
+    },
+    {
+      "id": "op-3db85cbff3",
+      "name": "カンタービレ",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "偵察兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%93%E3%83%AC",
+      "iconPath": "/img/operators/op-3db85cbff3.webp"
+    },
+    {
+      "id": "op-09b465a656",
+      "name": "キアーベ",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%82%A2%E3%83%BC%E3%83%99",
+      "iconPath": "/img/operators/op-09b465a656.webp"
+    },
+    {
+      "id": "op-d368316fc5",
+      "name": "グラニ",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A9%E3%83%8B",
+      "iconPath": "/img/operators/op-d368316fc5.webp"
+    },
+    {
+      "id": "op-a12268977f",
+      "name": "ケストレル",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%82%B9%E3%83%88%E3%83%AC%E3%83%AB",
+      "iconPath": "/img/operators/op-a12268977f.webp"
+    },
+    {
+      "id": "op-341d2d17a9",
+      "name": "サーファー",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "偵察兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC",
+      "iconPath": "/img/operators/op-341d2d17a9.webp"
+    },
+    {
+      "id": "op-af3bcaa61b",
+      "name": "ズィマー",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BA%E3%82%A3%E3%83%9E%E3%83%BC",
+      "iconPath": "/img/operators/op-af3bcaa61b.webp"
+    },
+    {
+      "id": "op-24ff550d70",
+      "name": "チルチャック",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "偵察兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%81%E3%83%AB%E3%83%81%E3%83%A3%E3%83%83%E3%82%AF",
+      "iconPath": "/img/operators/op-24ff550d70.webp"
+    },
+    {
+      "id": "op-c7c9765669",
+      "name": "テキサス",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%AD%E3%82%B5%E3%82%B9",
+      "iconPath": "/img/operators/op-c7c9765669.webp"
+    },
+    {
+      "id": "op-bdc1bcd0b8",
+      "name": "パズル",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "偵察兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%82%BA%E3%83%AB",
+      "iconPath": "/img/operators/op-bdc1bcd0b8.webp"
+    },
+    {
+      "id": "op-577588490c",
+      "name": "ブラックナイト",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-577588490c.webp"
+    },
+    {
+      "id": "op-c697f50dfb",
+      "name": "ポンシラス",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9D%E3%83%B3%E3%82%B7%E3%83%A9%E3%82%B9",
+      "iconPath": "/img/operators/op-c697f50dfb.webp"
+    },
+    {
+      "id": "op-82c96cecf6",
+      "name": "マツキリ",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "策士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%84%E3%82%AD%E3%83%AA",
+      "iconPath": "/img/operators/op-82c96cecf6.webp"
+    },
+    {
+      "id": "op-d949810f73",
+      "name": "ミトム",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%88%E3%83%A0",
+      "iconPath": "/img/operators/op-d949810f73.webp"
+    },
+    {
+      "id": "op-c390ebe770",
+      "name": "リード",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%83%BC%E3%83%89",
+      "iconPath": "/img/operators/op-c390ebe770.webp"
+    },
+    {
+      "id": "op-ca885d221a",
+      "name": "ワイルドメイン",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-ca885d221a.webp"
+    },
+    {
+      "id": "op-8440c71d96",
+      "name": "ワンチィン",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "旗手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AF%E3%83%B3%E3%83%81%E3%82%A3%E3%83%B3",
+      "iconPath": "/img/operators/op-8440c71d96.webp"
+    },
+    {
+      "id": "op-0507c8cf08",
+      "name": "歴陣鋭槍フェン",
+      "rarity": 5,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%AD%B4%E9%99%A3%E9%8B%AD%E6%A7%8D%E3%83%95%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-0507c8cf08.webp"
+    },
+    {
+      "id": "doc-49f4e5",
+      "name": "Doc",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "教官",
+      "wikiUrl": "https://arknights.wikiru.jp/?Doc",
+      "iconPath": "/img/operators/doc-49f4e5.webp"
+    },
+    {
+      "id": "fuze-35f243",
+      "name": "Fuze",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?Fuze",
+      "iconPath": "/img/operators/fuze-35f243.webp"
+    },
+    {
+      "id": "tachanka-9018c4",
+      "name": "Tachanka",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "剣豪",
+      "wikiUrl": "https://arknights.wikiru.jp/?Tachanka",
+      "iconPath": "/img/operators/tachanka-9018c4.webp"
+    },
+    {
+      "id": "op-68a4ac6c58",
+      "name": "アーミヤ(前衛)",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%BC%E3%83%9F%E3%83%A4(%E5%89%8D%E8%A1%9B)",
+      "iconPath": "/img/operators/op-68a4ac6c58.webp"
+    },
+    {
+      "id": "op-36716ed2b4",
+      "name": "アカフユ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "武者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%AB%E3%83%95%E3%83%A6",
+      "iconPath": "/img/operators/op-36716ed2b4.webp"
+    },
+    {
+      "id": "op-7c71818942",
+      "name": "アステシア",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B9%E3%83%86%E3%82%B7%E3%82%A2",
+      "iconPath": "/img/operators/op-7c71818942.webp"
+    },
+    {
+      "id": "op-f9a7aa3542",
+      "name": "インドラ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%B3%E3%83%89%E3%83%A9",
+      "iconPath": "/img/operators/op-f9a7aa3542.webp"
+    },
+    {
+      "id": "op-0f1a60a720",
+      "name": "ヴァルカリス",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%AB%E3%82%AB%E3%83%AA%E3%82%B9",
+      "iconPath": "/img/operators/op-0f1a60a720.webp"
+    },
+    {
+      "id": "op-1f9032c159",
+      "name": "ウィスラッシュ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "教官",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%82%B9%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5",
+      "iconPath": "/img/operators/op-1f9032c159.webp"
+    },
+    {
+      "id": "op-f973cdb773",
+      "name": "ウィンドチャイム",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "重剣士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%83%81%E3%83%A3%E3%82%A4%E3%83%A0",
+      "iconPath": "/img/operators/op-f973cdb773.webp"
+    },
+    {
+      "id": "op-da60cab2da",
+      "name": "エアースカーペ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%A2%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%9A",
+      "iconPath": "/img/operators/op-da60cab2da.webp"
+    },
+    {
+      "id": "op-96a3340752",
+      "name": "エンカク",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%B3%E3%82%AB%E3%82%AF",
+      "iconPath": "/img/operators/op-96a3340752.webp"
+    },
+    {
+      "id": "op-8d4f314414",
+      "name": "オッダ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "槌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AA%E3%83%83%E3%83%80",
+      "iconPath": "/img/operators/op-8d4f314414.webp"
+    },
+    {
+      "id": "op-eb5d5b98b4",
+      "name": "グレースベアラー",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "本源戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B9%E3%83%99%E3%82%A2%E3%83%A9%E3%83%BC",
+      "iconPath": "/img/operators/op-eb5d5b98b4.webp"
+    },
+    {
+      "id": "op-ce37d259c4",
+      "name": "サベージ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%99%E3%83%BC%E3%82%B8",
+      "iconPath": "/img/operators/op-ce37d259c4.webp"
+    },
+    {
+      "id": "op-3264b0e179",
+      "name": "シデロカ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%87%E3%83%AD%E3%82%AB",
+      "iconPath": "/img/operators/op-3264b0e179.webp"
+    },
+    {
+      "id": "s-bc1398",
+      "name": "ジンオウSカタパルト",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "傭兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%B3%E3%82%AA%E3%82%A6S%E3%82%AB%E3%82%BF%E3%83%91%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/s-bc1398.webp"
+    },
+    {
+      "id": "op-323108c47a",
+      "name": "スペクター",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-323108c47a.webp"
+    },
+    {
+      "id": "op-d5c2459733",
+      "name": "スワイヤー",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "教官",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC",
+      "iconPath": "/img/operators/op-d5c2459733.webp"
+    },
+    {
+      "id": "op-bf274d5344",
+      "name": "ダグザ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%80%E3%82%B0%E3%82%B6",
+      "iconPath": "/img/operators/op-bf274d5344.webp"
+    },
+    {
+      "id": "op-02d91622eb",
+      "name": "テキーラ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "解放者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%AD%E3%83%BC%E3%83%A9",
+      "iconPath": "/img/operators/op-02d91622eb.webp"
+    },
+    {
+      "id": "op-d3537d278d",
+      "name": "バイビーク",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "剣豪",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%82%A4%E3%83%93%E3%83%BC%E3%82%AF",
+      "iconPath": "/img/operators/op-d3537d278d.webp"
+    },
+    {
+      "id": "op-5ea9dd83bd",
+      "name": "ハイモア",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "鎌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%82%A4%E3%83%A2%E3%82%A2",
+      "iconPath": "/img/operators/op-5ea9dd83bd.webp"
+    },
+    {
+      "id": "op-25ffe23e63",
+      "name": "ハディヤ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "傭兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%83%87%E3%82%A3%E3%83%A4",
+      "iconPath": "/img/operators/op-25ffe23e63.webp"
+    },
+    {
+      "id": "op-f2ddae74ab",
+      "name": "ブライオファイタ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "教官",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF",
+      "iconPath": "/img/operators/op-f2ddae74ab.webp"
+    },
+    {
+      "id": "op-fee295927c",
+      "name": "フランカ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AB",
+      "iconPath": "/img/operators/op-fee295927c.webp"
+    },
+    {
+      "id": "op-87c83715fc",
+      "name": "フリント",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%83%AA%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-87c83715fc.webp"
+    },
+    {
+      "id": "op-8c05bfa7d9",
+      "name": "ブローカ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB",
+      "iconPath": "/img/operators/op-8c05bfa7d9.webp"
+    },
+    {
+      "id": "op-d308b6ac5d",
+      "name": "モーガン",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3",
+      "iconPath": "/img/operators/op-d308b6ac5d.webp"
+    },
+    {
+      "id": "op-8f740ea198",
+      "name": "ラ・プルマ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "鎌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A9%E3%83%BB%E3%83%97%E3%83%AB%E3%83%9E",
+      "iconPath": "/img/operators/op-8f740ea198.webp"
+    },
+    {
+      "id": "op-15e452317a",
+      "name": "ライオス",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A9%E3%82%A4%E3%82%AA%E3%82%B9",
+      "iconPath": "/img/operators/op-15e452317a.webp"
+    },
+    {
+      "id": "op-9b27bb8118",
+      "name": "ラップランド",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%B3%E3%83%89",
+      "iconPath": "/img/operators/op-9b27bb8118.webp"
+    },
+    {
+      "id": "op-a9297bf1df",
+      "name": "リェータ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%82%A7%E3%83%BC%E3%82%BF",
+      "iconPath": "/img/operators/op-a9297bf1df.webp"
+    },
+    {
+      "id": "s-06f470",
+      "name": "レウスSノイルホーン",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "武者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%A6%E3%82%B9S%E3%83%8E%E3%82%A4%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/s-06f470.webp"
+    },
+    {
+      "id": "op-01eb123fd6",
+      "name": "祐天寺にゃむ",
+      "rarity": 5,
+      "operatorClass": "前衛",
+      "subClass": "槌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%A5%90%E5%A4%A9%E5%AF%BA%E3%81%AB%E3%82%83%E3%82%80",
+      "iconPath": "/img/operators/op-01eb123fd6.webp"
+    },
+    {
+      "id": "blitz-ca6744",
+      "name": "Blitz",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "哨戒衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?Blitz",
+      "iconPath": "/img/operators/blitz-ca6744.webp"
+    },
+    {
+      "id": "op-61e7e30f63",
+      "name": "アスベストス",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "術技衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B9%E3%83%99%E3%82%B9%E3%83%88%E3%82%B9",
+      "iconPath": "/img/operators/op-61e7e30f63.webp"
+    },
+    {
+      "id": "op-f728b9335f",
+      "name": "アッシュロック",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "堅城砲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AD%E3%83%83%E3%82%AF",
+      "iconPath": "/img/operators/op-f728b9335f.webp"
+    },
+    {
+      "id": "op-1030125d3e",
+      "name": "アンダーフロー",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "哨戒衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC%E3%83%95%E3%83%AD%E3%83%BC",
+      "iconPath": "/img/operators/op-1030125d3e.webp"
+    },
+    {
+      "id": "op-632f640f47",
+      "name": "ヴァルカン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "破壊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%AB%E3%82%AB%E3%83%B3",
+      "iconPath": "/img/operators/op-632f640f47.webp"
+    },
+    {
+      "id": "op-2017e8a432",
+      "name": "ヴェトチキ",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "破壊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A7%E3%83%88%E3%83%81%E3%82%AD",
+      "iconPath": "/img/operators/op-2017e8a432.webp"
+    },
+    {
+      "id": "op-6028cd93d3",
+      "name": "ウン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%B3",
+      "iconPath": "/img/operators/op-6028cd93d3.webp"
+    },
+    {
+      "id": "op-b625242020",
+      "name": "オーロラ",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "決闘者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+      "iconPath": "/img/operators/op-b625242020.webp"
+    },
+    {
+      "id": "op-18821e82f0",
+      "name": "クラックボーン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "本源衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-18821e82f0.webp"
+    },
+    {
+      "id": "op-200b60f530",
+      "name": "クロワッサン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AD%E3%83%AF%E3%83%83%E3%82%B5%E3%83%B3",
+      "iconPath": "/img/operators/op-200b60f530.webp"
+    },
+    {
+      "id": "op-2eca39396e",
+      "name": "ケルン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "本源衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%83%AB%E3%83%B3",
+      "iconPath": "/img/operators/op-2eca39396e.webp"
+    },
+    {
+      "id": "op-ac349772cf",
+      "name": "シャレム",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "術技衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A3%E3%83%AC%E3%83%A0",
+      "iconPath": "/img/operators/op-ac349772cf.webp"
+    },
+    {
+      "id": "op-764fd66bcd",
+      "name": "セメント",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "決闘者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BB%E3%83%A1%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-764fd66bcd.webp"
+    },
+    {
+      "id": "op-d0afc19128",
+      "name": "センシ",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BB%E3%83%B3%E3%82%B7",
+      "iconPath": "/img/operators/op-d0afc19128.webp"
+    },
+    {
+      "id": "op-ea18907638",
+      "name": "ツェルニー",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "術技衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%84%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%BC",
+      "iconPath": "/img/operators/op-ea18907638.webp"
+    },
+    {
+      "id": "op-40f1905bd9",
+      "name": "ニアール",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8B%E3%82%A2%E3%83%BC%E3%83%AB",
+      "iconPath": "/img/operators/op-40f1905bd9.webp"
+    },
+    {
+      "id": "op-bed8dc0ec4",
+      "name": "バイソン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%82%A4%E3%82%BD%E3%83%B3",
+      "iconPath": "/img/operators/op-bed8dc0ec4.webp"
+    },
+    {
+      "id": "op-fa488cf364",
+      "name": "ファイヤーホイッスル",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "堅城砲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A1%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%9B%E3%82%A4%E3%83%83%E3%82%B9%E3%83%AB",
+      "iconPath": "/img/operators/op-fa488cf364.webp"
+    },
+    {
+      "id": "op-24c90d1cd5",
+      "name": "フィラエ",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "本源衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A3%E3%83%A9%E3%82%A8",
+      "iconPath": "/img/operators/op-24c90d1cd5.webp"
+    },
+    {
+      "id": "op-4bbaad26f4",
+      "name": "ベースライン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-4bbaad26f4.webp"
+    },
+    {
+      "id": "op-74ef133d4e",
+      "name": "ヘビーレイン",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%98%E3%83%93%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-74ef133d4e.webp"
+    },
+    {
+      "id": "op-b7f4fed04d",
+      "name": "リスカム",
+      "rarity": 5,
+      "operatorClass": "重装",
+      "subClass": "哨戒衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%82%B9%E3%82%AB%E3%83%A0",
+      "iconPath": "/img/operators/op-b7f4fed04d.webp"
+    },
+    {
+      "id": "op-5b60d80087",
+      "name": "アオスタ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "散弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%AA%E3%82%B9%E3%82%BF",
+      "iconPath": "/img/operators/op-5b60d80087.webp"
+    },
+    {
+      "id": "op-c29097cc6f",
+      "name": "アズリウス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%BA%E3%83%AA%E3%82%A6%E3%82%B9",
+      "iconPath": "/img/operators/op-c29097cc6f.webp"
+    },
+    {
+      "id": "op-8b96ebcb1b",
+      "name": "アンドレアナ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "戦術射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%82%A2%E3%83%8A",
+      "iconPath": "/img/operators/op-8b96ebcb1b.webp"
+    },
+    {
+      "id": "op-8cb48642eb",
+      "name": "イグゼキュター",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "散弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%82%B0%E3%82%BC%E3%82%AD%E3%83%A5%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-8cb48642eb.webp"
+    },
+    {
+      "id": "op-729af32f8e",
+      "name": "インサイダー",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC",
+      "iconPath": "/img/operators/op-729af32f8e.webp"
+    },
+    {
+      "id": "op-6883546982",
+      "name": "エイプリル",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%A4%E3%83%97%E3%83%AA%E3%83%AB",
+      "iconPath": "/img/operators/op-6883546982.webp"
+    },
+    {
+      "id": "op-0bb4041d7c",
+      "name": "エラト",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "破城射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%A9%E3%83%88",
+      "iconPath": "/img/operators/op-0bb4041d7c.webp"
+    },
+    {
+      "id": "op-31c58f238f",
+      "name": "キチセイ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "散弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%81%E3%82%BB%E3%82%A4",
+      "iconPath": "/img/operators/op-31c58f238f.webp"
+    },
+    {
+      "id": "op-e543691262",
+      "name": "グレースロート",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%88",
+      "iconPath": "/img/operators/op-e543691262.webp"
+    },
+    {
+      "id": "op-57f4190918",
+      "name": "コールドショット",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "狩人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-57f4190918.webp"
+    },
+    {
+      "id": "op-034ea05dff",
+      "name": "シェーシャ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%82%A7%E3%83%BC%E3%82%B7%E3%83%A3",
+      "iconPath": "/img/operators/op-034ea05dff.webp"
+    },
+    {
+      "id": "op-94800a0589",
+      "name": "ジエユン",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%82%A8%E3%83%A6%E3%83%B3",
+      "iconPath": "/img/operators/op-94800a0589.webp"
+    },
+    {
+      "id": "op-26b562746d",
+      "name": "ジュー",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "破城射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%A5%E3%83%BC",
+      "iconPath": "/img/operators/op-26b562746d.webp"
+    },
+    {
+      "id": "op-3a7013deec",
+      "name": "スカイボックス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "翔空射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-3a7013deec.webp"
+    },
+    {
+      "id": "op-765824b942",
+      "name": "スノーハンター",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "狩人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-765824b942.webp"
+    },
+    {
+      "id": "op-a7658f6e4b",
+      "name": "トギフォンス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "破城射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%88%E3%82%AE%E3%83%95%E3%82%A9%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-a7658f6e4b.webp"
+    },
+    {
+      "id": "op-d2d3ff4b6c",
+      "name": "ファイヤーウォッチ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "戦術射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A1%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81",
+      "iconPath": "/img/operators/op-d2d3ff4b6c.webp"
+    },
+    {
+      "id": "op-b5203cc92a",
+      "name": "プラチナ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A",
+      "iconPath": "/img/operators/op-b5203cc92a.webp"
+    },
+    {
+      "id": "op-bcd5c00f9e",
+      "name": "ブリギッド",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "旋輪射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AA%E3%82%AE%E3%83%83%E3%83%89",
+      "iconPath": "/img/operators/op-bcd5c00f9e.webp"
+    },
+    {
+      "id": "op-c72e121884",
+      "name": "プロヴァンス",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "精密射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AD%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-c72e121884.webp"
+    },
+    {
+      "id": "op-175adbb6fb",
+      "name": "メテオリーテ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%86%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%86",
+      "iconPath": "/img/operators/op-175adbb6fb.webp"
+    },
+    {
+      "id": "op-a024231e39",
+      "name": "メラナイト",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "精密射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%A9%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-a024231e39.webp"
+    },
+    {
+      "id": "op-2be4589f5e",
+      "name": "ルナカブ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "戦術射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AB%E3%83%8A%E3%82%AB%E3%83%96",
+      "iconPath": "/img/operators/op-2be4589f5e.webp"
+    },
+    {
+      "id": "op-69deafac51",
+      "name": "寒芒クルース",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E5%AF%92%E8%8A%92%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B9",
+      "iconPath": "/img/operators/op-69deafac51.webp"
+    },
+    {
+      "id": "op-0e91e8ce15",
+      "name": "承曦グレイ",
+      "rarity": 5,
+      "operatorClass": "狙撃",
+      "subClass": "投擲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%89%BF%E6%9B%A6%E3%82%B0%E3%83%AC%E3%82%A4",
+      "iconPath": "/img/operators/op-0e91e8ce15.webp"
+    },
+    {
+      "id": "op-0f0a5a927a",
+      "name": "アーミヤ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%BC%E3%83%9F%E3%83%A4",
+      "iconPath": "/img/operators/op-0f0a5a927a.webp"
+    },
+    {
+      "id": "op-50fc1bd165",
+      "name": "アイリス",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "秘術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9",
+      "iconPath": "/img/operators/op-50fc1bd165.webp"
+    },
+    {
+      "id": "op-a75ab1db8d",
+      "name": "アステジーニ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "連鎖術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B9%E3%83%86%E3%82%B8%E3%83%BC%E3%83%8B",
+      "iconPath": "/img/operators/op-a75ab1db8d.webp"
+    },
+    {
+      "id": "op-88f4749133",
+      "name": "アブサント",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%96%E3%82%B5%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-88f4749133.webp"
+    },
+    {
+      "id": "op-6f9c261155",
+      "name": "アロマ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "爆撃術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%AD%E3%83%9E",
+      "iconPath": "/img/operators/op-6f9c261155.webp"
+    },
+    {
+      "id": "op-b9332524c0",
+      "name": "イェラ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "操機術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%82%A7%E3%83%A9",
+      "iconPath": "/img/operators/op-b9332524c0.webp"
+    },
+    {
+      "id": "op-42daa2976d",
+      "name": "ウォーミー",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "本源術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%9F%E3%83%BC",
+      "iconPath": "/img/operators/op-42daa2976d.webp"
+    },
+    {
+      "id": "op-85094861f8",
+      "name": "カニパラート",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%8B%E3%83%91%E3%83%A9%E3%83%BC%E3%83%88",
+      "iconPath": "/img/operators/op-85094861f8.webp"
+    },
+    {
+      "id": "op-0382cd2310",
+      "name": "コロセラム",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "爆撃術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B3%E3%83%AD%E3%82%BB%E3%83%A9%E3%83%A0",
+      "iconPath": "/img/operators/op-0382cd2310.webp"
+    },
+    {
+      "id": "op-c827d128d0",
+      "name": "サンタラ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%B3%E3%82%BF%E3%83%A9",
+      "iconPath": "/img/operators/op-c827d128d0.webp"
+    },
+    {
+      "id": "op-12b15de1cd",
+      "name": "スカイフレア",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%95%E3%83%AC%E3%82%A2",
+      "iconPath": "/img/operators/op-12b15de1cd.webp"
+    },
+    {
+      "id": "op-722a550930",
+      "name": "ディアマンテ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "本源術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%87%E3%82%A3%E3%82%A2%E3%83%9E%E3%83%B3%E3%83%86",
+      "iconPath": "/img/operators/op-722a550930.webp"
+    },
+    {
+      "id": "op-bf24c0f16f",
+      "name": "テクノ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "創霊術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%AF%E3%83%8E",
+      "iconPath": "/img/operators/op-bf24c0f16f.webp"
+    },
+    {
+      "id": "op-d43b0b190e",
+      "name": "デルフィーン",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "秘術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%87%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-d43b0b190e.webp"
+    },
+    {
+      "id": "op-420b3620bb",
+      "name": "トミミ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%88%E3%83%9F%E3%83%9F",
+      "iconPath": "/img/operators/op-420b3620bb.webp"
+    },
+    {
+      "id": "op-39874e6329",
+      "name": "ナイトメア",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2",
+      "iconPath": "/img/operators/op-39874e6329.webp"
+    },
+    {
+      "id": "op-3d2384d733",
+      "name": "ハーモニー",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "秘術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC",
+      "iconPath": "/img/operators/op-3d2384d733.webp"
+    },
+    {
+      "id": "op-484e410246",
+      "name": "ビーズワクス",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "法陣術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%82%BA%E3%83%AF%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-484e410246.webp"
+    },
+    {
+      "id": "op-01e2fdfd37",
+      "name": "ミス・クリスティーン",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "本源術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%82%B9%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-01e2fdfd37.webp"
+    },
+    {
+      "id": "op-ecc2a95ce8",
+      "name": "ミニマリスト",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "操機術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AA%E3%82%B9%E3%83%88",
+      "iconPath": "/img/operators/op-ecc2a95ce8.webp"
+    },
+    {
+      "id": "op-bd56c56b7d",
+      "name": "ミント",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "法陣術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-bd56c56b7d.webp"
+    },
+    {
+      "id": "op-9a78752a93",
+      "name": "リプレーザ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AA%E3%83%97%E3%83%AC%E3%83%BC%E3%82%B6",
+      "iconPath": "/img/operators/op-9a78752a93.webp"
+    },
+    {
+      "id": "op-11e19bfbef",
+      "name": "レイズ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "連鎖術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-11e19bfbef.webp"
+    },
+    {
+      "id": "op-279a646c8c",
+      "name": "レオンハルト",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-279a646c8c.webp"
+    },
+    {
+      "id": "op-bdf6c1dc06",
+      "name": "ロックロック",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "操機術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%83%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF",
+      "iconPath": "/img/operators/op-bdf6c1dc06.webp"
+    },
+    {
+      "id": "op-70a8504973",
+      "name": "炎獄ラヴァ",
+      "rarity": 5,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%82%8E%E7%8D%84%E3%83%A9%E3%83%B4%E3%82%A1",
+      "iconPath": "/img/operators/op-70a8504973.webp"
+    },
+    {
+      "id": "op-d6d7381486",
+      "name": "アーミヤ(医療)",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "呪癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%BC%E3%83%9F%E3%83%A4(%E5%8C%BB%E7%99%82)",
+      "iconPath": "/img/operators/op-d6d7381486.webp"
+    },
+    {
+      "id": "op-114369c9d0",
+      "name": "ヴァンデラ",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "呪癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%87%E3%83%A9",
+      "iconPath": "/img/operators/op-114369c9d0.webp"
+    },
+    {
+      "id": "op-431ab37cc5",
+      "name": "ウィスパーレイン",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "療養師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%B3",
+      "iconPath": "/img/operators/op-431ab37cc5.webp"
+    },
+    {
+      "id": "op-2d732d4614",
+      "name": "ウクシク",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "連鎖癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%AF%E3%82%B7%E3%82%AF",
+      "iconPath": "/img/operators/op-2d732d4614.webp"
+    },
+    {
+      "id": "op-bda6c62aa7",
+      "name": "サイレンス",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-bda6c62aa7.webp"
+    },
+    {
+      "id": "op-a210f946e9",
+      "name": "セイロン",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "療養師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BB%E3%82%A4%E3%83%AD%E3%83%B3",
+      "iconPath": "/img/operators/op-a210f946e9.webp"
+    },
+    {
+      "id": "op-d30e57552e",
+      "name": "タラクサカム",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "空癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BF%E3%83%A9%E3%82%AF%E3%82%B5%E3%82%AB%E3%83%A0",
+      "iconPath": "/img/operators/op-d30e57552e.webp"
+    },
+    {
+      "id": "op-aacd468d5d",
+      "name": "トゥイエ",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%88%E3%82%A5%E3%82%A4%E3%82%A8",
+      "iconPath": "/img/operators/op-aacd468d5d.webp"
+    },
+    {
+      "id": "op-2c953da752",
+      "name": "ノウエル",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "療養師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8E%E3%82%A6%E3%82%A8%E3%83%AB",
+      "iconPath": "/img/operators/op-2c953da752.webp"
+    },
+    {
+      "id": "op-ca4373b03d",
+      "name": "ハニーベリー",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "放浪医",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%83%8B%E3%83%BC%E3%83%99%E3%83%AA%E3%83%BC",
+      "iconPath": "/img/operators/op-ca4373b03d.webp"
+    },
+    {
+      "id": "op-8e28895e2a",
+      "name": "パピルス",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "連鎖癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%94%E3%83%AB%E3%82%B9",
+      "iconPath": "/img/operators/op-8e28895e2a.webp"
+    },
+    {
+      "id": "op-8456abf830",
+      "name": "パプリカ",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "連鎖癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%97%E3%83%AA%E3%82%AB",
+      "iconPath": "/img/operators/op-8456abf830.webp"
+    },
+    {
+      "id": "op-2c1d54f19d",
+      "name": "ハロルド",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "放浪医",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%83%AD%E3%83%AB%E3%83%89",
+      "iconPath": "/img/operators/op-2c1d54f19d.webp"
+    },
+    {
+      "id": "op-a78fd6f60d",
+      "name": "フィリオプシス",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "群癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%97%E3%82%B7%E3%82%B9",
+      "iconPath": "/img/operators/op-a78fd6f60d.webp"
+    },
+    {
+      "id": "op-3157f394c3",
+      "name": "フォリニック",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A9%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF",
+      "iconPath": "/img/operators/op-3157f394c3.webp"
+    },
+    {
+      "id": "op-cd52667630",
+      "name": "ブリーズ",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "群癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA",
+      "iconPath": "/img/operators/op-cd52667630.webp"
+    },
+    {
+      "id": "op-c5cad30739",
+      "name": "マルベリー",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "放浪医",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%AB%E3%83%99%E3%83%AA%E3%83%BC",
+      "iconPath": "/img/operators/op-c5cad30739.webp"
+    },
+    {
+      "id": "op-e810a2513b",
+      "name": "レコードキーパー",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%AD%E3%83%BC%E3%83%91%E3%83%BC",
+      "iconPath": "/img/operators/op-e810a2513b.webp"
+    },
+    {
+      "id": "op-883cbadfd4",
+      "name": "ローズソルト",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "群癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%BC%E3%82%BA%E3%82%BD%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-883cbadfd4.webp"
+    },
+    {
+      "id": "op-611fc7f503",
+      "name": "ワルファリン",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AF%E3%83%AB%E3%83%95%E3%82%A1%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-611fc7f503.webp"
+    },
+    {
+      "id": "op-d0d8383127",
+      "name": "濯塵ハイビスカス",
+      "rarity": 5,
+      "operatorClass": "医療",
+      "subClass": "呪癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E6%BF%AF%E5%A1%B5%E3%83%8F%E3%82%A4%E3%83%93%E3%82%B9%E3%82%AB%E3%82%B9",
+      "iconPath": "/img/operators/op-d0d8383127.webp"
+    },
+    {
+      "id": "op-dcb0cc22ed",
+      "name": "アランナ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "工匠",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%A9%E3%83%B3%E3%83%8A",
+      "iconPath": "/img/operators/op-dcb0cc22ed.webp"
+    },
+    {
+      "id": "op-17a806ac64",
+      "name": "イースチナ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%81%E3%83%8A",
+      "iconPath": "/img/operators/op-17a806ac64.webp"
+    },
+    {
+      "id": "op-73475eff35",
+      "name": "ヴァラルクビン",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祭儀師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%A9%E3%83%AB%E3%82%AF%E3%83%93%E3%83%B3",
+      "iconPath": "/img/operators/op-73475eff35.webp"
+    },
+    {
+      "id": "op-53c59efe7c",
+      "name": "ウインドフリット",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "工匠",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%89%E3%83%95%E3%83%AA%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-53c59efe7c.webp"
+    },
+    {
+      "id": "op-8b8ec0ab8a",
+      "name": "キャサリン",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "工匠",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%A3%E3%82%B5%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-8b8ec0ab8a.webp"
+    },
+    {
+      "id": "op-c9be6cad50",
+      "name": "クエルクス",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%82%A8%E3%83%AB%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-c9be6cad50.webp"
+    },
+    {
+      "id": "op-d17abf9aa4",
+      "name": "グラウコス",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A9%E3%82%A6%E3%82%B3%E3%82%B9",
+      "iconPath": "/img/operators/op-d17abf9aa4.webp"
+    },
+    {
+      "id": "op-ba427c17e9",
+      "name": "グレインバッズ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%90%E3%83%83%E3%82%BA",
+      "iconPath": "/img/operators/op-ba427c17e9.webp"
+    },
+    {
+      "id": "op-cfee566cd3",
+      "name": "サンドレコナー",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AC%E3%82%B3%E3%83%8A%E3%83%BC",
+      "iconPath": "/img/operators/op-cfee566cd3.webp"
+    },
+    {
+      "id": "op-dfebb6577f",
+      "name": "シーン",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-dfebb6577f.webp"
+    },
+    {
+      "id": "op-90b6deb4f5",
+      "name": "シィンズゥ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%82%A3%E3%83%B3%E3%82%BA%E3%82%A5",
+      "iconPath": "/img/operators/op-90b6deb4f5.webp"
+    },
+    {
+      "id": "op-d3c5d7d595",
+      "name": "シャマレ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "呪詛師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A3%E3%83%9E%E3%83%AC",
+      "iconPath": "/img/operators/op-d3c5d7d595.webp"
+    },
+    {
+      "id": "op-2d6fa57bd3",
+      "name": "ソラ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "吟遊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BD%E3%83%A9",
+      "iconPath": "/img/operators/op-2d6fa57bd3.webp"
+    },
+    {
+      "id": "op-d2bb7b4b32",
+      "name": "ツキノギ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%84%E3%82%AD%E3%83%8E%E3%82%AE",
+      "iconPath": "/img/operators/op-d2bb7b4b32.webp"
+    },
+    {
+      "id": "op-bd2cc5541c",
+      "name": "ハイディ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "吟遊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%82%A4%E3%83%87%E3%82%A3",
+      "iconPath": "/img/operators/op-bd2cc5541c.webp"
+    },
+    {
+      "id": "op-9dde888ab2",
+      "name": "プラマニクス",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "呪詛師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%A9%E3%83%9E%E3%83%8B%E3%82%AF%E3%82%B9",
+      "iconPath": "/img/operators/op-9dde888ab2.webp"
+    },
+    {
+      "id": "op-9892c6a573",
+      "name": "プロヴァイゾ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AD%E3%83%B4%E3%82%A1%E3%82%A4%E3%82%BE",
+      "iconPath": "/img/operators/op-9892c6a573.webp"
+    },
+    {
+      "id": "op-613a0d16f4",
+      "name": "ボタニ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祭儀師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9C%E3%82%BF%E3%83%8B",
+      "iconPath": "/img/operators/op-613a0d16f4.webp"
+    },
+    {
+      "id": "op-c19b2379a4",
+      "name": "ボビング",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祭儀師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9C%E3%83%93%E3%83%B3%E3%82%B0",
+      "iconPath": "/img/operators/op-c19b2379a4.webp"
+    },
+    {
+      "id": "op-a1cdc13344",
+      "name": "メイヤー",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%82%A4%E3%83%A4%E3%83%BC",
+      "iconPath": "/img/operators/op-a1cdc13344.webp"
+    },
+    {
+      "id": "op-55f8e12f20",
+      "name": "ルシーラ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "呪詛師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%A9",
+      "iconPath": "/img/operators/op-55f8e12f20.webp"
+    },
+    {
+      "id": "op-caf6c34c19",
+      "name": "九色鹿",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E4%B9%9D%E8%89%B2%E9%B9%BF",
+      "iconPath": "/img/operators/op-caf6c34c19.webp"
+    },
+    {
+      "id": "op-0a8b648ea0",
+      "name": "三角初華",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "吟遊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E4%B8%89%E8%A7%92%E5%88%9D%E8%8F%AF",
+      "iconPath": "/img/operators/op-0a8b648ea0.webp"
+    },
+    {
+      "id": "op-64e1bbdb39",
+      "name": "萃香パフューマー",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "祈祷師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%90%83%E9%A6%99%E3%83%91%E3%83%95%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%BC",
+      "iconPath": "/img/operators/op-64e1bbdb39.webp"
+    },
+    {
+      "id": "frost-17636d",
+      "name": "Frost",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "罠師",
+      "wikiUrl": "https://arknights.wikiru.jp/?Frost",
+      "iconPath": "/img/operators/frost-17636d.webp"
+    },
+    {
+      "id": "iana-7967b1",
+      "name": "Iana",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "傀儡師",
+      "wikiUrl": "https://arknights.wikiru.jp/?Iana",
+      "iconPath": "/img/operators/iana-7967b1.webp"
+    },
+    {
+      "id": "op-195091c51f",
+      "name": "アーモンド",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "鉤縄師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89",
+      "iconPath": "/img/operators/op-195091c51f.webp"
+    },
+    {
+      "id": "op-06dd110238",
+      "name": "ウユウ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "行商人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%A6%E3%82%A6",
+      "iconPath": "/img/operators/op-06dd110238.webp"
+    },
+    {
+      "id": "op-ea80905517",
+      "name": "ウルフェナイト",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "罠師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%83%AB%E3%83%95%E3%82%A7%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-ea80905517.webp"
+    },
+    {
+      "id": "op-7cd5579847",
+      "name": "エフイーター",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "推撃手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%95%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-7cd5579847.webp"
+    },
+    {
+      "id": "op-8938361433",
+      "name": "エンフォーサー",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "推撃手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B5%E3%83%BC",
+      "iconPath": "/img/operators/op-8938361433.webp"
+    },
+    {
+      "id": "op-75968a498a",
+      "name": "カゼマル",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "傀儡師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%82%BC%E3%83%9E%E3%83%AB",
+      "iconPath": "/img/operators/op-75968a498a.webp"
+    },
+    {
+      "id": "op-91ab1df0e1",
+      "name": "カフカ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%95%E3%82%AB",
+      "iconPath": "/img/operators/op-91ab1df0e1.webp"
+    },
+    {
+      "id": "op-48f29e3fb6",
+      "name": "キララ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "潜伏者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%A9%E3%83%A9",
+      "iconPath": "/img/operators/op-48f29e3fb6.webp"
+    },
+    {
+      "id": "op-17c4fa421e",
+      "name": "クリフハート",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "鉤縄師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AA%E3%83%95%E3%83%8F%E3%83%BC%E3%83%88",
+      "iconPath": "/img/operators/op-17c4fa421e.webp"
+    },
+    {
+      "id": "op-1ad1189dc2",
+      "name": "スノーズント",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "鉤縄師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%8E%E3%83%BC%E3%82%BA%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-1ad1189dc2.webp"
+    },
+    {
+      "id": "op-794b5ae823",
+      "name": "スプリア",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "鬼才",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%97%E3%83%AA%E3%82%A2",
+      "iconPath": "/img/operators/op-794b5ae823.webp"
+    },
+    {
+      "id": "op-432655272a",
+      "name": "ティッピ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "巡空者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%82%A3%E3%83%83%E3%83%94",
+      "iconPath": "/img/operators/op-432655272a.webp"
+    },
+    {
+      "id": "op-6d60443b6b",
+      "name": "フィグリーノ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "行商人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A3%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%8E",
+      "iconPath": "/img/operators/op-6d60443b6b.webp"
+    },
+    {
+      "id": "op-73fc01b142",
+      "name": "ブリキ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "錬金士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%96%E3%83%AA%E3%82%AD",
+      "iconPath": "/img/operators/op-73fc01b142.webp"
+    },
+    {
+      "id": "op-b0a9ed2945",
+      "name": "ベナ",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "傀儡師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%99%E3%83%8A",
+      "iconPath": "/img/operators/op-b0a9ed2945.webp"
+    },
+    {
+      "id": "op-dcc2365ddc",
+      "name": "マンティコア",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "潜伏者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B3%E3%82%A2",
+      "iconPath": "/img/operators/op-dcc2365ddc.webp"
+    },
+    {
+      "id": "op-34f67a6252",
+      "name": "レッド",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%83%83%E3%83%89",
+      "iconPath": "/img/operators/op-34f67a6252.webp"
+    },
+    {
+      "id": "op-1f51a06021",
+      "name": "ロビン",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "罠師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%93%E3%83%B3",
+      "iconPath": "/img/operators/op-1f51a06021.webp"
+    },
+    {
+      "id": "op-2d89b39414",
+      "name": "ワイフー",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AF%E3%82%A4%E3%83%95%E3%83%BC",
+      "iconPath": "/img/operators/op-2d89b39414.webp"
+    },
+    {
+      "id": "op-a39871e950",
+      "name": "若葉睦",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "傀儡師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E8%8B%A5%E8%91%89%E7%9D%A6",
+      "iconPath": "/img/operators/op-a39871e950.webp"
+    },
+    {
+      "id": "op-77c88a170d",
+      "name": "八幡海鈴",
+      "rarity": 5,
+      "operatorClass": "特殊",
+      "subClass": "潜伏者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E5%85%AB%E5%B9%A1%E6%B5%B7%E9%88%B4",
+      "iconPath": "/img/operators/op-77c88a170d.webp"
+    },
+    {
+      "id": "op-3502a4f3c7",
+      "name": "ヴィグナ",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A3%E3%82%B0%E3%83%8A",
+      "iconPath": "/img/operators/op-3502a4f3c7.webp"
+    },
+    {
+      "id": "op-f7828e4197",
+      "name": "クーリエ",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%BC%E3%83%AA%E3%82%A8",
+      "iconPath": "/img/operators/op-f7828e4197.webp"
+    },
+    {
+      "id": "op-160339094d",
+      "name": "スカベンジャー",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%AB%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-160339094d.webp"
+    },
+    {
+      "id": "op-72a35e7462",
+      "name": "スネグーラチカ",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "subClass": "偵察兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%8D%E3%82%B0%E3%83%BC%E3%83%A9%E3%83%81%E3%82%AB",
+      "iconPath": "/img/operators/op-72a35e7462.webp"
+    },
+    {
+      "id": "op-a39a136c08",
+      "name": "テンニンカ",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "subClass": "旗手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%AB",
+      "iconPath": "/img/operators/op-a39a136c08.webp"
+    },
+    {
+      "id": "op-029a79188b",
+      "name": "ビーンストーク",
+      "rarity": 4,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF",
+      "iconPath": "/img/operators/op-029a79188b.webp"
+    },
+    {
+      "id": "op-0759ede580",
+      "name": "アレーン",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%AC%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-0759ede580.webp"
+    },
+    {
+      "id": "op-a90742b98b",
+      "name": "ウィンドスクート",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "解放者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%88",
+      "iconPath": "/img/operators/op-a90742b98b.webp"
+    },
+    {
+      "id": "op-f2b20d42be",
+      "name": "ウタゲ",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "武者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A6%E3%82%BF%E3%82%B2",
+      "iconPath": "/img/operators/op-f2b20d42be.webp"
+    },
+    {
+      "id": "op-29374ef803",
+      "name": "エステル",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A8%E3%82%B9%E3%83%86%E3%83%AB",
+      "iconPath": "/img/operators/op-29374ef803.webp"
+    },
+    {
+      "id": "op-2cdec724be",
+      "name": "カッター",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "剣豪",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-2cdec724be.webp"
+    },
+    {
+      "id": "op-b9313d5136",
+      "name": "クォーツ",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "重剣士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%82%A9%E3%83%BC%E3%83%84",
+      "iconPath": "/img/operators/op-b9313d5136.webp"
+    },
+    {
+      "id": "op-62eac2d1b0",
+      "name": "コンビクション",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B3%E3%83%B3%E3%83%93%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-62eac2d1b0.webp"
+    },
+    {
+      "id": "op-3f7030423d",
+      "name": "ジャッキー",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AD%E3%83%BC",
+      "iconPath": "/img/operators/op-3f7030423d.webp"
+    },
+    {
+      "id": "op-a0a98b8e0d",
+      "name": "ドーベルマン",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "教官",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%89%E3%83%BC%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3",
+      "iconPath": "/img/operators/op-a0a98b8e0d.webp"
+    },
+    {
+      "id": "op-a1b0106e4d",
+      "name": "ビーハンター",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "闘士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-a1b0106e4d.webp"
+    },
+    {
+      "id": "op-1704721c18",
+      "name": "ヒューマス",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "鎌撃士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%82%B9",
+      "iconPath": "/img/operators/op-1704721c18.webp"
+    },
+    {
+      "id": "op-d66716073e",
+      "name": "フロストリーフ",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%83%AD%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%95",
+      "iconPath": "/img/operators/op-d66716073e.webp"
+    },
+    {
+      "id": "op-befd0817cf",
+      "name": "マトイマル",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%88%E3%82%A4%E3%83%9E%E3%83%AB",
+      "iconPath": "/img/operators/op-befd0817cf.webp"
+    },
+    {
+      "id": "op-cc424a91b1",
+      "name": "ムース",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "術戦士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A0%E3%83%BC%E3%82%B9",
+      "iconPath": "/img/operators/op-cc424a91b1.webp"
+    },
+    {
+      "id": "op-b22e33bd1d",
+      "name": "羅小黒",
+      "rarity": 4,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E7%BE%85%E5%B0%8F%E9%BB%92",
+      "iconPath": "/img/operators/op-b22e33bd1d.webp"
+    },
+    {
+      "id": "op-7732dcc268",
+      "name": "クオーラ",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%82%AA%E3%83%BC%E3%83%A9",
+      "iconPath": "/img/operators/op-7732dcc268.webp"
+    },
+    {
+      "id": "op-eda1b01bdf",
+      "name": "グム",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A0",
+      "iconPath": "/img/operators/op-eda1b01bdf.webp"
+    },
+    {
+      "id": "op-ece2306c20",
+      "name": "ジュナー",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "subClass": "術技衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%A5%E3%83%8A%E3%83%BC",
+      "iconPath": "/img/operators/op-ece2306c20.webp"
+    },
+    {
+      "id": "op-7e23778886",
+      "name": "バブル",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%83%96%E3%83%AB",
+      "iconPath": "/img/operators/op-7e23778886.webp"
+    },
+    {
+      "id": "op-a3b5d00bd0",
+      "name": "マッターホルン",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9E%E3%83%83%E3%82%BF%E3%83%BC%E3%83%9B%E3%83%AB%E3%83%B3",
+      "iconPath": "/img/operators/op-a3b5d00bd0.webp"
+    },
+    {
+      "id": "op-700ff4abdd",
+      "name": "ルトナダ",
+      "rarity": 4,
+      "operatorClass": "重装",
+      "subClass": "破壊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AB%E3%83%88%E3%83%8A%E3%83%80",
+      "iconPath": "/img/operators/op-700ff4abdd.webp"
+    },
+    {
+      "id": "op-31eadf2bbb",
+      "name": "アシッドドロップ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "精密射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B7%E3%83%83%E3%83%89%E3%83%89%E3%83%AD%E3%83%83%E3%83%97",
+      "iconPath": "/img/operators/op-31eadf2bbb.webp"
+    },
+    {
+      "id": "op-8929cd1933",
+      "name": "アンブリエル",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "戦術射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%83%96%E3%83%AA%E3%82%A8%E3%83%AB",
+      "iconPath": "/img/operators/op-8929cd1933.webp"
+    },
+    {
+      "id": "op-1b2eb7f197",
+      "name": "ヴァーミル",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%9F%E3%83%AB",
+      "iconPath": "/img/operators/op-1b2eb7f197.webp"
+    },
+    {
+      "id": "op-bc8887422a",
+      "name": "ケイパー",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "旋輪射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B1%E3%82%A4%E3%83%91%E3%83%BC",
+      "iconPath": "/img/operators/op-bc8887422a.webp"
+    },
+    {
+      "id": "op-970d2a9064",
+      "name": "ジェシカ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%82%A7%E3%82%B7%E3%82%AB",
+      "iconPath": "/img/operators/op-970d2a9064.webp"
+    },
+    {
+      "id": "op-cd83529862",
+      "name": "シラユキ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A9%E3%83%A6%E3%82%AD",
+      "iconPath": "/img/operators/op-cd83529862.webp"
+    },
+    {
+      "id": "op-f38dffd38a",
+      "name": "トター",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "破城射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%88%E3%82%BF%E3%83%BC",
+      "iconPath": "/img/operators/op-f38dffd38a.webp"
+    },
+    {
+      "id": "op-b01e45d986",
+      "name": "パインコーン",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "散弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-b01e45d986.webp"
+    },
+    {
+      "id": "op-fac80f812d",
+      "name": "メイ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%82%A4",
+      "iconPath": "/img/operators/op-fac80f812d.webp"
+    },
+    {
+      "id": "op-f3d878e328",
+      "name": "メテオ",
+      "rarity": 4,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%86%E3%82%AA",
+      "iconPath": "/img/operators/op-f3d878e328.webp"
+    },
+    {
+      "id": "op-1d95be2a69",
+      "name": "アコルト",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "爆撃術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%82%B3%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-1d95be2a69.webp"
+    },
+    {
+      "id": "op-44725a3616",
+      "name": "インディゴ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "秘術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B4",
+      "iconPath": "/img/operators/op-44725a3616.webp"
+    },
+    {
+      "id": "op-24d240d552",
+      "name": "カシャ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "操機術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%82%B7%E3%83%A3",
+      "iconPath": "/img/operators/op-24d240d552.webp"
+    },
+    {
+      "id": "op-c64d7e97ea",
+      "name": "ギターノ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AE%E3%82%BF%E3%83%BC%E3%83%8E",
+      "iconPath": "/img/operators/op-c64d7e97ea.webp"
+    },
+    {
+      "id": "op-c0f67ba0a9",
+      "name": "グレイ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%AC%E3%82%A4",
+      "iconPath": "/img/operators/op-c0f67ba0a9.webp"
+    },
+    {
+      "id": "op-f74f66b608",
+      "name": "プリン",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "連鎖術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-f74f66b608.webp"
+    },
+    {
+      "id": "op-711a8cd675",
+      "name": "ヘイズ",
+      "rarity": 4,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%98%E3%82%A4%E3%82%BA",
+      "iconPath": "/img/operators/op-711a8cd675.webp"
+    },
+    {
+      "id": "op-054e022d81",
+      "name": "ガヴィル",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AC%E3%83%B4%E3%82%A3%E3%83%AB",
+      "iconPath": "/img/operators/op-054e022d81.webp"
+    },
+    {
+      "id": "op-d7cea1066c",
+      "name": "ススーロ",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%82%B9%E3%83%BC%E3%83%AD",
+      "iconPath": "/img/operators/op-d7cea1066c.webp"
+    },
+    {
+      "id": "op-7eee4320c8",
+      "name": "セイリュウ",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "subClass": "療養師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%BB%E3%82%A4%E3%83%AA%E3%83%A5%E3%82%A6",
+      "iconPath": "/img/operators/op-7eee4320c8.webp"
+    },
+    {
+      "id": "op-e2d6a11f69",
+      "name": "チェストナット",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "subClass": "放浪医",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%81%E3%82%A7%E3%82%B9%E3%83%88%E3%83%8A%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-e2d6a11f69.webp"
+    },
+    {
+      "id": "op-1ffd1604d3",
+      "name": "パフューマー",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "subClass": "群癒師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%91%E3%83%95%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%BC",
+      "iconPath": "/img/operators/op-1ffd1604d3.webp"
+    },
+    {
+      "id": "op-d5f3b64041",
+      "name": "ミルラ",
+      "rarity": 4,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%AB%E3%83%A9",
+      "iconPath": "/img/operators/op-d5f3b64041.webp"
+    },
+    {
+      "id": "op-b218554580",
+      "name": "アーススピリット",
+      "rarity": 4,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%BC%E3%82%B9%E3%82%B9%E3%83%94%E3%83%AA%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-b218554580.webp"
+    },
+    {
+      "id": "op-9ae6a0bd10",
+      "name": "ディピカ",
+      "rarity": 4,
+      "operatorClass": "補助",
+      "subClass": "召喚師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%87%E3%82%A3%E3%83%94%E3%82%AB",
+      "iconPath": "/img/operators/op-9ae6a0bd10.webp"
+    },
+    {
+      "id": "op-17bd6754f2",
+      "name": "ポデンコ",
+      "rarity": 4,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9D%E3%83%87%E3%83%B3%E3%82%B3",
+      "iconPath": "/img/operators/op-17bd6754f2.webp"
+    },
+    {
+      "id": "op-945e4d826d",
+      "name": "ロベルタ",
+      "rarity": 4,
+      "operatorClass": "補助",
+      "subClass": "工匠",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%99%E3%83%AB%E3%82%BF",
+      "iconPath": "/img/operators/op-945e4d826d.webp"
+    },
+    {
+      "id": "op-0b35e76cb1",
+      "name": "イーサン",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "潜伏者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A4%E3%83%BC%E3%82%B5%E3%83%B3",
+      "iconPath": "/img/operators/op-0b35e76cb1.webp"
+    },
+    {
+      "id": "op-314ae34ec7",
+      "name": "ヴァーダント",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "傀儡師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%80%E3%83%B3%E3%83%88",
+      "iconPath": "/img/operators/op-314ae34ec7.webp"
+    },
+    {
+      "id": "op-b76e09e829",
+      "name": "グラベル",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B0%E3%83%A9%E3%83%99%E3%83%AB",
+      "iconPath": "/img/operators/op-b76e09e829.webp"
+    },
+    {
+      "id": "op-4a0d618145",
+      "name": "コントレイル",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "巡空者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AC%E3%82%A4%E3%83%AB",
+      "iconPath": "/img/operators/op-4a0d618145.webp"
+    },
+    {
+      "id": "op-f9b5765e2d",
+      "name": "ジェイ",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "行商人",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%82%A7%E3%82%A4",
+      "iconPath": "/img/operators/op-f9b5765e2d.webp"
+    },
+    {
+      "id": "op-25a60e5076",
+      "name": "ショウ",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "推撃手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B7%E3%83%A7%E3%82%A6",
+      "iconPath": "/img/operators/op-25a60e5076.webp"
+    },
+    {
+      "id": "op-70c2c1e249",
+      "name": "ロープ",
+      "rarity": 4,
+      "operatorClass": "特殊",
+      "subClass": "鉤縄師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%BC%E3%83%97",
+      "iconPath": "/img/operators/op-70c2c1e249.webp"
+    },
+    {
+      "id": "op-978751bebc",
+      "name": "バニラ",
+      "rarity": 3,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%90%E3%83%8B%E3%83%A9",
+      "iconPath": "/img/operators/op-978751bebc.webp"
+    },
+    {
+      "id": "op-c163781208",
+      "name": "フェン",
+      "rarity": 3,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%95%E3%82%A7%E3%83%B3",
+      "iconPath": "/img/operators/op-c163781208.webp"
+    },
+    {
+      "id": "op-adee440cf3",
+      "name": "プリュム",
+      "rarity": 3,
+      "operatorClass": "先鋒",
+      "subClass": "突撃兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AA%E3%83%A5%E3%83%A0",
+      "iconPath": "/img/operators/op-adee440cf3.webp"
+    },
+    {
+      "id": "op-860ec6099f",
+      "name": "ポプカル",
+      "rarity": 3,
+      "operatorClass": "前衛",
+      "subClass": "強襲者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9D%E3%83%97%E3%82%AB%E3%83%AB",
+      "iconPath": "/img/operators/op-860ec6099f.webp"
+    },
+    {
+      "id": "op-b798a6f99e",
+      "name": "ミッドナイト",
+      "rarity": 3,
+      "operatorClass": "前衛",
+      "subClass": "領主",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9F%E3%83%83%E3%83%89%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-b798a6f99e.webp"
+    },
+    {
+      "id": "op-1df2a8c550",
+      "name": "メランサ",
+      "rarity": 3,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B5",
+      "iconPath": "/img/operators/op-1df2a8c550.webp"
+    },
+    {
+      "id": "op-0ccd320f7d",
+      "name": "カーディ",
+      "rarity": 3,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%83%BC%E3%83%87%E3%82%A3",
+      "iconPath": "/img/operators/op-0ccd320f7d.webp"
+    },
+    {
+      "id": "op-85840229d8",
+      "name": "スポット",
+      "rarity": 3,
+      "operatorClass": "重装",
+      "subClass": "庇護衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88",
+      "iconPath": "/img/operators/op-85840229d8.webp"
+    },
+    {
+      "id": "op-c06d0de626",
+      "name": "ビーグル",
+      "rarity": 3,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%93%E3%83%BC%E3%82%B0%E3%83%AB",
+      "iconPath": "/img/operators/op-c06d0de626.webp"
+    },
+    {
+      "id": "op-30c133740b",
+      "name": "アドナキエル",
+      "rarity": 3,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%89%E3%83%8A%E3%82%AD%E3%82%A8%E3%83%AB",
+      "iconPath": "/img/operators/op-30c133740b.webp"
+    },
+    {
+      "id": "op-09e0ca74fc",
+      "name": "カタパルト",
+      "rarity": 3,
+      "operatorClass": "狙撃",
+      "subClass": "榴弾射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AB%E3%82%BF%E3%83%91%E3%83%AB%E3%83%88",
+      "iconPath": "/img/operators/op-09e0ca74fc.webp"
+    },
+    {
+      "id": "op-e09021ad7b",
+      "name": "クルース",
+      "rarity": 3,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B9",
+      "iconPath": "/img/operators/op-e09021ad7b.webp"
+    },
+    {
+      "id": "op-fd9190fc7d",
+      "name": "スチュワード",
+      "rarity": 3,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B9%E3%83%81%E3%83%A5%E3%83%AF%E3%83%BC%E3%83%89",
+      "iconPath": "/img/operators/op-fd9190fc7d.webp"
+    },
+    {
+      "id": "op-f495ed1c77",
+      "name": "ラヴァ",
+      "rarity": 3,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A9%E3%83%B4%E3%82%A1",
+      "iconPath": "/img/operators/op-f495ed1c77.webp"
+    },
+    {
+      "id": "op-cee6d2ac8c",
+      "name": "アンセル",
+      "rarity": 3,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%B3%E3%82%BB%E3%83%AB",
+      "iconPath": "/img/operators/op-cee6d2ac8c.webp"
+    },
+    {
+      "id": "op-e581503420",
+      "name": "ハイビスカス",
+      "rarity": 3,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8F%E3%82%A4%E3%83%93%E3%82%B9%E3%82%AB%E3%82%B9",
+      "iconPath": "/img/operators/op-e581503420.webp"
+    },
+    {
+      "id": "op-01f3d59901",
+      "name": "オーキッド",
+      "rarity": 3,
+      "operatorClass": "補助",
+      "subClass": "緩速師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%AA%E3%83%BC%E3%82%AD%E3%83%83%E3%83%89",
+      "iconPath": "/img/operators/op-01f3d59901.webp"
+    },
+    {
+      "id": "op-c302970cd9",
+      "name": "ヤトウ",
+      "rarity": 2,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%A4%E3%83%88%E3%82%A6",
+      "iconPath": "/img/operators/op-c302970cd9.webp"
+    },
+    {
+      "id": "op-882d0a4cc4",
+      "name": "ノイルホーン",
+      "rarity": 2,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%8E%E3%82%A4%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%B3",
+      "iconPath": "/img/operators/op-882d0a4cc4.webp"
+    },
+    {
+      "id": "op-86dadaee17",
+      "name": "レンジャー",
+      "rarity": 2,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC",
+      "iconPath": "/img/operators/op-86dadaee17.webp"
+    },
+    {
+      "id": "12f-7910f8",
+      "name": "12F",
+      "rarity": 2,
+      "operatorClass": "術師",
+      "subClass": "拡散術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?12F",
+      "iconPath": "/img/operators/12f-7910f8.webp"
+    },
+    {
+      "id": "op-66a22c45c0",
+      "name": "ドゥリン",
+      "rarity": 2,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%89%E3%82%A5%E3%83%AA%E3%83%B3",
+      "iconPath": "/img/operators/op-66a22c45c0.webp"
+    },
+    {
+      "id": "confess-47-ce3646",
+      "name": "CONFESS-47",
+      "rarity": 1,
+      "operatorClass": "先鋒",
+      "subClass": "先駆兵",
+      "wikiUrl": "https://arknights.wikiru.jp/?CONFESS-47",
+      "iconPath": "/img/operators/confess-47-ce3646.webp"
+    },
+    {
+      "id": "op-730902f802",
+      "name": "ロドス隠密隊",
+      "rarity": 1,
+      "operatorClass": "先鋒",
+      "subClass": "戦術家",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%AD%E3%83%89%E3%82%B9%E9%9A%A0%E5%AF%86%E9%9A%8A",
+      "iconPath": "/img/operators/op-730902f802.webp"
+    },
+    {
+      "id": "castle-3-6c5f56",
+      "name": "Castle-3",
+      "rarity": 1,
+      "operatorClass": "前衛",
+      "subClass": "勇士",
+      "wikiUrl": "https://arknights.wikiru.jp/?Castle-3",
+      "iconPath": "/img/operators/castle-3-6c5f56.webp"
+    },
+    {
+      "id": "friston-3-dea3fc",
+      "name": "Friston-3",
+      "rarity": 1,
+      "operatorClass": "重装",
+      "subClass": "重盾衛士",
+      "wikiUrl": "https://arknights.wikiru.jp/?Friston-3",
+      "iconPath": "/img/operators/friston-3-dea3fc.webp"
+    },
+    {
+      "id": "op-87ff02cbeb",
+      "name": "ジャスティスナイト",
+      "rarity": 1,
+      "operatorClass": "狙撃",
+      "subClass": "速射手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%88",
+      "iconPath": "/img/operators/op-87ff02cbeb.webp"
+    },
+    {
+      "id": "op-71ddf4a626",
+      "name": "テラ大陸調査団",
+      "rarity": 1,
+      "operatorClass": "狙撃",
+      "subClass": "投擲手",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%86%E3%83%A9%E5%A4%A7%E9%99%B8%E8%AA%BF%E6%9F%BB%E5%9B%A3",
+      "iconPath": "/img/operators/op-71ddf4a626.webp"
+    },
+    {
+      "id": "gallus-9984aa",
+      "name": "GALLUS²",
+      "rarity": 1,
+      "operatorClass": "術師",
+      "subClass": "中堅術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?GALLUS%C2%B2",
+      "iconPath": "/img/operators/gallus-9984aa.webp"
+    },
+    {
+      "id": "lancet-2-a48e53",
+      "name": "Lancet-2",
+      "rarity": 1,
+      "operatorClass": "医療",
+      "subClass": "医師",
+      "wikiUrl": "https://arknights.wikiru.jp/?Lancet-2",
+      "iconPath": "/img/operators/lancet-2-a48e53.webp"
+    },
+    {
+      "id": "phonor-0-bce19f",
+      "name": "PhonoR-0",
+      "rarity": 1,
+      "operatorClass": "補助",
+      "subClass": "祭儀師",
+      "wikiUrl": "https://arknights.wikiru.jp/?PhonoR-0",
+      "iconPath": "/img/operators/phonor-0-bce19f.webp"
+    },
+    {
+      "id": "u-official-2b0764",
+      "name": "U-Official",
+      "rarity": 1,
+      "operatorClass": "補助",
+      "subClass": "吟遊者",
+      "wikiUrl": "https://arknights.wikiru.jp/?U-Official",
+      "iconPath": "/img/operators/u-official-2b0764.webp"
+    },
+    {
+      "id": "thrm-ex-1cfdd6",
+      "name": "THRM-EX",
+      "rarity": 1,
+      "operatorClass": "特殊",
+      "subClass": "執行者",
+      "wikiUrl": "https://arknights.wikiru.jp/?THRM-EX",
+      "iconPath": "/img/operators/thrm-ex-1cfdd6.webp"
+    }
+  ]
+}
