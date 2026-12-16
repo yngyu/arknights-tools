@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://arknights.wikiru.jp/?%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7",
-  "operatorCount": 420,
+  "operatorCount": 422,
   "operators": [
     {
       "id": "op-3a5be3b5d7",
@@ -640,6 +640,15 @@
       "subClass": "散弾射手",
       "wikiUrl": "https://arknights.wikiru.jp/?%E9%81%8A%E9%BE%8D%E3%83%81%E3%82%A7%E3%83%B3",
       "iconPath": "/img/operators/op-602c1e1ae4.webp"
+    },
+    {
+      "id": "op-bcfbb3632a",
+      "name": "アフリッサ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "subClass": "爆撃術師",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%95%E3%83%AA%E3%83%83%E3%82%B5",
+      "iconPath": "/img/operators/op-bcfbb3632a.webp"
     },
     {
       "id": "op-8df7094fc3",
@@ -2665,6 +2674,15 @@
       "subClass": "緩速師",
       "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%97%E3%83%AD%E3%83%B4%E3%82%A1%E3%82%A4%E3%82%BE",
       "iconPath": "/img/operators/op-9892c6a573.webp"
+    },
+    {
+      "id": "op-7b40a00127",
+      "name": "ペドロ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "subClass": "遊撃者",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9A%E3%83%89%E3%83%AD",
+      "iconPath": "/img/operators/op-7b40a00127.webp"
     },
     {
       "id": "op-613a0d16f4",

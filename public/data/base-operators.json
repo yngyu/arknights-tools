@@ -284,7 +284,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -340,7 +341,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -943,7 +945,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -972,7 +975,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1001,7 +1005,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1030,7 +1035,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1089,7 +1095,8 @@
       "isRobot": false,
       "baseTags": [
         "alter",
-        "knight"
+        "knight",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1413,7 +1420,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1442,7 +1450,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1550,7 +1559,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -1905,7 +1915,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -2376,6 +2387,7 @@
       "isRobot": false,
       "baseTags": [
         "alter",
+        "mh_hunter",
         "siracusa"
       ],
       "skills": [
@@ -2405,7 +2417,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -2429,7 +2442,8 @@
       "isRobot": false,
       "baseTags": [
         "alter",
-        "elite_op"
+        "elite_op",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -2512,7 +2526,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -2631,7 +2646,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -2661,6 +2677,7 @@
       "isRobot": false,
       "baseTags": [
         "alter",
+        "mh_hunter",
         "wandermedic"
       ],
       "skills": [
@@ -2819,7 +2836,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3015,7 +3033,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3044,7 +3063,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3073,7 +3093,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3238,7 +3259,8 @@
       "isRobot": false,
       "baseTags": [
         "alter",
-        "mh_cat"
+        "mh_cat",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3458,7 +3480,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3487,7 +3510,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3510,7 +3534,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -3539,7 +3564,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -4002,7 +4028,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -4831,7 +4858,8 @@
       "isRobot": false,
       "baseTags": [
         "alter",
-        "mh_cat"
+        "mh_cat",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -6013,7 +6041,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -6042,7 +6071,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -6721,7 +6751,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -7225,7 +7256,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
@@ -7855,7 +7887,8 @@
       "isSpChar": true,
       "isRobot": false,
       "baseTags": [
-        "alter"
+        "alter",
+        "mh_hunter"
       ],
       "skills": [
         {
