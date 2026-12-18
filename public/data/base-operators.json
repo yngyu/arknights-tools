@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://arknights.wikiru.jp/?%E5%9F%BA%E5%9C%B0%E3%82%B9%E3%82%AD%E3%83%AB",
   "gameDataSourceUrl": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/master/jp/gamedata/excel/building_data.json",
-  "operatorCount": 418,
+  "operatorCount": 420,
   "operators": [
     {
       "id": "op-3a5be3b5d7",
@@ -989,7 +989,7 @@
           "buffId": "meet_spd_bd[002]",
           "buffName": "扶危義侠",
           "roomType": "MEETING",
-          "description": "応接室配置時、手がかり捜索速度+20%、俗世の憂10につき、追加で+1%"
+          "description": "応接室配置時、手がかり捜索速度+20%、俗世之憂10につき、追加で+1%"
         }
       ]
     },
@@ -1573,7 +1573,7 @@
           "buffId": "control_mp_expand_double[000]",
           "buffName": "バベルの旗印",
           "roomType": "CONTROL",
-          "description": "制御中枢配置時、他の施設内で仕事中のオペレーターの体力が1時間ごとに+0.1回復し、シヴィライト・エテルナを配置した場合は追加で+0.1回復（制御中枢内の他のスキル間とは特殊比較方式が適用される）"
+          "description": "制御中枢配置時、他の施設内で仕事中のオペレーターの体力が1時間ごとに+0.1回復し、制御中枢にシヴィライト・エテルナを配置した場合は追加で+0.1回復（制御中枢内の他のスキル間とは特殊比較方式が適用される）"
         }
       ]
     },
@@ -1702,7 +1702,7 @@
           "buffId": "trade_ord_line_durin[010]",
           "buffName": "地下の住人",
           "roomType": "TRADING",
-          "description": "貿易所配置時、基地内（補佐と活動室利用者を除く）に配置中のドゥリン族オペレーター1人につき（最大4人）、配置貿易所の純金生産ラインの数1+"
+          "description": "貿易所配置時、基地内（補佐と活動室利用者を除く）に配置中のドゥリン族オペレーター1人につき（最大4人）、配置貿易所の純金生産ラインの数+1"
         }
       ]
     },
@@ -1761,7 +1761,7 @@
           "buffId": "dorm_exchangeAp[000]",
           "buffName": "一蓮托生",
           "roomType": "DORMITORY",
-          "description": "宿舎休養時、自身の体力が最大値であれば、同じ宿舎内で一つ前に配置したオペレーター1人と体力を入れ替わる"
+          "description": "宿舎休養時、自身の体力が最大値であれば、同じ宿舎内で一つ前に配置したオペレーター1人と体力を入れ替える"
         }
       ]
     },
@@ -1934,6 +1934,33 @@
       ]
     },
     {
+      "id": "op-bcfbb3632a",
+      "aliasIds": [],
+      "gameId": "char_4229_aphris",
+      "name": "アフリッサ",
+      "rarity": 6,
+      "operatorClass": "術師",
+      "iconPath": "/img/operators/op-bcfbb3632a.webp",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%82%A2%E3%83%95%E3%83%AA%E3%83%83%E3%82%B5",
+      "isSpChar": false,
+      "isRobot": false,
+      "baseTags": [],
+      "skills": [
+        {
+          "buffId": "manu_formula_spd[214]",
+          "buffName": "源岩解析",
+          "roomType": "MANUFACTURE",
+          "description": "製造所配置時、源石製造の製造効率+35%"
+        },
+        {
+          "buffId": "workshop_formula_device[050]",
+          "buffName": "DIY・源岩",
+          "roomType": "WORKSHOP",
+          "description": "加工所で源岩系素材を加工時、副産物の入手確率+90%"
+        }
+      ]
+    },
+    {
       "id": "op-8df7094fc3",
       "aliasIds": [],
       "gameId": "char_134_ifrit",
@@ -2027,7 +2054,7 @@
           "buffId": "trade_ord_spd_bd_n1[000]",
           "buffName": "音感",
           "roomType": "TRADING",
-          "description": "製造所配置時、宿舎中のオペレーター1人につき、知覚情報+1。1の知覚情報が1の静かなる共鳴に転化される"
+          "description": "貿易所配置時、宿舎中のオペレーター1人につき、知覚情報+1。1の知覚情報が1の静かなる共鳴に転化される"
         },
         {
           "buffId": "trade_ord_spd_bd[010]",
@@ -2081,7 +2108,7 @@
           "buffId": "manu_prod_spd_addition[031]",
           "buffName": "「まてない」",
           "roomType": "MANUFACTURE",
-          "description": "製造所配置時、最初の1時間製造効率+20%、その後まで1時間ごと更に+1%、最終的に+25%になる"
+          "description": "製造所配置時、最初の1時間製造効率+20%、その後は1時間ごとにさらに+1%、最終的に+25%になる"
         }
       ]
     },
@@ -2125,7 +2152,7 @@
           "buffId": "control_mp_cost&bd1[000]",
           "buffName": "「物を以て喜ばず」",
           "roomType": "CONTROL",
-          "description": "制御中枢配置時、制御中枢内全員の体力が1時間ごとに+0.05回復。自身の体力が12を以下の時、俗世之憂+15"
+          "description": "制御中枢配置時、制御中枢内全員の体力が1時間ごとに+0.05回復。自身の体力が12以下の時、俗世之憂+15"
         },
         {
           "buffId": "control_mp_cost&bd2[000]",
@@ -4265,7 +4292,7 @@
           "buffId": "trade_cost&bd2[001]",
           "buffName": "遠き便りを手に",
           "roomType": "TRADING",
-          "description": "貿易所配置時、配属オペレーターの1時間ごとの体力消費量-0.1、俗世の憂10につき、体力消費量が追加で-0.02"
+          "description": "貿易所配置時、配属オペレーターの1時間ごとの体力消費量-0.1、俗世之憂10につき、体力消費量が追加で-0.02"
         }
       ]
     },
@@ -6452,7 +6479,7 @@
           "buffId": "control_tra_limit&spd[010]",
           "buffName": "計算上手",
           "roomType": "CONTROL",
-          "description": "制御中枢配属時、貿易所に配置されたグラスゴーオペレーター1人につき、受注効率+10%"
+          "description": "制御中枢配属時、同じ貿易所に配置されたグラスゴーオペレーター1人につき、受注効率+10%"
         }
       ]
     },
@@ -7165,7 +7192,7 @@
           "buffId": "hire_spd_bd_n1_n1[200]",
           "buffName": "救援隊業務・災後検診",
           "roomType": "HIRE",
-          "description": "事務室配置時、公開求人の最大同時求人可能数が2より1多いごとに、俗世の憂+10"
+          "description": "事務室配置時、公開求人の最大同時求人可能数が2より1多いごとに、俗世之憂+10"
         }
       ]
     },
@@ -7518,7 +7545,7 @@
           "buffId": "manu_prod_spd_addition[041]",
           "buffName": "タイムラプス",
           "roomType": "MANUFACTURE",
-          "description": "製造所配置時、最初の1時間製造効率+15%、その後まで1時間ごと更に+2%、最終的に+25%になる"
+          "description": "製造所配置時、最初の1時間製造効率+15%、その後は1時間ごとにさらに+2%、最終的に+25%になる"
         },
         {
           "buffId": "manu_formula_limit[0000]",
@@ -7712,6 +7739,27 @@
           "buffName": "違約金請求β",
           "roomType": "TRADING",
           "description": "貿易所配置時、次に受注する金属オーダーが違約オーダーならば、純金の納品数が+2追加される"
+        }
+      ]
+    },
+    {
+      "id": "op-7b40a00127",
+      "aliasIds": [],
+      "gameId": "char_4234_pedro",
+      "name": "ペドロ",
+      "rarity": 5,
+      "operatorClass": "補助",
+      "iconPath": "/img/operators/op-7b40a00127.webp",
+      "wikiUrl": "https://arknights.wikiru.jp/?%E3%83%9A%E3%83%89%E3%83%AD",
+      "isSpChar": false,
+      "isRobot": false,
+      "baseTags": [],
+      "skills": [
+        {
+          "buffId": "train_spd&profession3[191]",
+          "buffName": "実戦技術：遊撃者",
+          "roomType": "TRAINING",
+          "description": "訓練室で協力者として配置時、補助の訓練速度+30%。訓練者の職分が遊撃者である場合、訓練速度がさらに+45%"
         }
       ]
     },
@@ -8430,7 +8478,7 @@
           "buffId": "manu_prod_spd_variable2[000]",
           "buffName": "コンビネーション",
           "roomType": "MANUFACTURE",
-          "description": "製造所配置時、配置製造所の製造効率5%上昇（施設の数量による製造効率上昇を含めず）につき、製造効率+5%、最大40%"
+          "description": "製造所配置時、自身以外の配属オペレーターによる配置製造所の製造効率5%上昇（施設の数量による製造効率上昇を含めず）につき、製造効率+5%、最大40%"
         }
       ]
     },
@@ -8699,7 +8747,7 @@
           "buffId": "meet_spd&clue[000]",
           "buffName": "義侠の人脈",
           "roomType": "MEETING",
-          "description": "応接室配置時、公開求人の最大同時求人可能数が2より1多いごとに、事務連絡速度+5%"
+          "description": "応接室配置時、公開求人の最大同時求人可能数が2より1多いごとに、手がかり捜索速度+5%"
         },
         {
           "buffId": "meet_spd_notOwned&exchange[000]",
@@ -10204,7 +10252,7 @@
           "buffId": "manu_prod_spd_addition[030]",
           "buffName": "せっかち",
           "roomType": "MANUFACTURE",
-          "description": "製造所配置時、最初の1時間製造効率+20%、その後まで1時間ごと更に+1%、最終的に+25%になる"
+          "description": "製造所配置時、最初の1時間製造効率+20%、その後は1時間ごとにさらに+1%、最終的に+25%になる"
         },
         {
           "buffId": "trade_ord_spd[001]",
@@ -10482,7 +10530,7 @@
           "buffId": "manu_prod_spd_addition[040]",
           "buffName": "のんびり",
           "roomType": "MANUFACTURE",
-          "description": "製造所配置時、最初の1時間製造効率+15%、その後まで1時間ごと更に+2%、最終的に+25%になる"
+          "description": "製造所配置時、最初の1時間製造効率+15%、その後は1時間ごとにさらに+2%、最終的に+25%になる"
         },
         {
           "buffId": "dorm_rec_oneself[000]",
