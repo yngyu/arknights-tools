@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM node:26-slim AS builder
+FROM --platform=$BUILDPLATFORM node:26.15.1-slim AS builder
 WORKDIR /app
 
 RUN npm install -g pnpm@12.18.0
