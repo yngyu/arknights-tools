@@ -49,26 +49,6 @@ jobs:
       - name: Build
         run: pnpm run build
 
-  docker-build:
-    name: Docker build
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check out
-        uses: actions/checkout@v7
-
-      - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v4
-
-      - name: Build Docker image
-        uses: docker/build-push-action@v7
-        with:
-          context: .
-          file: Dockerfile
-          push: false
-          platforms: linux/amd64
-          cache-from: type=gha,scope=arknights-tools
-          provenance: "false"
-
   actionlint:
     name: actionlint
     if: github.event_name == 'pull_request'

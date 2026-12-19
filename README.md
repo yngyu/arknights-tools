@@ -24,7 +24,7 @@
 - TypeScript + React 19 + Vite + Tailwind CSS v4 + Biome
 - `tesseract.js`（クライアント完結 OCR）
 - `cheerio` + `sharp`（データ & アイコン同期スクリプト）
-- Docker (`nginx:1-alpine` マルチステージビルド、`linux/amd64` / `linux/arm64`)
+- Cloudflare Pages（`https://arknights-planner.pages.dev`）
 
 ## ローカル開発
 
@@ -44,18 +44,12 @@ pnpm test           # ユニットテスト実行
 pnpm run build      # 本番ビルド (dist/)
 ```
 
-> オペレーターアイコン（`public/img/operators/`）はリポジトリに含めていません。初回開発時やローカルでのコンテナビルド前に `pnpm run sync-data` を実行してください（GitHub Actions の `Deployment` ワークフローではビルド前に自動取得します）。
+> オペレーターアイコン（`public/img/operators/`）はリポジトリに含めていません。初回開発時やローカルでのビルド前に `pnpm run sync-data` を実行してください（GitHub Actions の `Deployment` ワークフローではビルド前に自動取得します）。
 
-## コンテナビルド
+## デプロイ
 
-```bash
-pnpm run sync-data
-docker build -t arknights-tools:local .
-docker run --rm -p 8080:80 arknights-tools:local
-```
-
-- ヘルスチェックエンドポイント: `GET /healthz`（`200 ok`）
-- `main` / `master` への push およびデータ更新時に GitHub Actions（`.github/workflows/deploy.yaml`）が `ghcr.io/<owner>/arknights-tools:latest`（`linux/amd64`, `linux/arm64`）をビルド・プッシュします。
+- `main` / `master` への push およびデータ更新時に GitHub Actions（`.github/workflows/deploy.yaml`）が静的サイトをビルドし、Cloudflare Pages（`arknights-planner.pages.dev`）へ自動デプロイします。
+- キャッシュヘッダー設定は `public/_headers` で管理しています。
 
 ## ライセンス・免責事項
 
