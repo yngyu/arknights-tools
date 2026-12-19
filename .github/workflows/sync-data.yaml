@@ -12,7 +12,7 @@ concurrency:
 
 permissions:
   contents: write
-  packages: write
+  deployments: write
 
 jobs:
   sync:
@@ -66,12 +66,13 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   deploy:
-    name: Rebuild container image after data update
+    name: Redeploy to Cloudflare Pages after data update
     needs: sync
     if: needs.sync.outputs.updated == 'true'
     uses: ./.github/workflows/deploy.yaml
     with:
       ref: ${{ needs.sync.outputs.sha }}
+    secrets: inherit
     permissions:
       contents: read
-      packages: write
+      deployments: write
