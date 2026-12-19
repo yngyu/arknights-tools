@@ -28,7 +28,7 @@ export function Layout({
             </div>
             <div>
               <h1 className="text-base font-bold tracking-wider text-zinc-100 sm:text-lg">
-                ARKNIGHTS TOOLS
+                ARKNIGHTS UTILITY
               </h1>
               <p className="hidden text-xs text-zinc-400 sm:block">
                 ドクター向けユーティリティ集

@@ -2,7 +2,7 @@ import { CLASS_TAGS } from '../recruit/constants.ts';
 import type { OperatorClass, Rarity } from '../recruit/types.ts';
 import type { Operator } from './types.ts';
 
-export const OWNED_OPERATORS_STORAGE_KEY = 'arknights-tools:owned-operators:v1';
+export const OWNED_OPERATORS_STORAGE_KEY = 'arknights-utility:owned-operators:v1';
 export const OWNED_OPERATORS_EXPORT_VERSION = 1;
 
 export const RARITY_DESC_ORDER: readonly Rarity[] = [6, 5, 4, 3, 2, 1];

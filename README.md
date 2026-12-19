@@ -1,4 +1,4 @@
-# Arknights Tools
+# Arknights Utility
 
 アークナイツ（Arknights）向けの非公式 Web ツール集です。
 
@@ -24,7 +24,7 @@
 - TypeScript + React 19 + Vite + Tailwind CSS v4 + Biome
 - `tesseract.js`（クライアント完結 OCR）
 - `cheerio` + `sharp`（データ & アイコン同期スクリプト）
-- Cloudflare Pages（`https://arknights-planner.pages.dev`）
+- Cloudflare Pages（`https://arknights-utility.pages.dev`）
 
 ## ローカル開発
 
@@ -48,7 +48,7 @@ pnpm run build      # 本番ビルド (dist/)
 
 ## デプロイ
 
-- `main` / `master` への push およびデータ更新時に GitHub Actions（`.github/workflows/deploy.yaml`）が静的サイトをビルドし、Cloudflare Pages（`arknights-planner.pages.dev`）へ自動デプロイします。
+- `main` / `master` への push およびデータ更新時に GitHub Actions（`.github/workflows/deploy.yaml`）が静的サイトをビルドし、Cloudflare Pages（`arknights-utility.pages.dev`）へ自動デプロイします。
 - キャッシュヘッダー設定は `public/_headers` で管理しています。
 
 ## ライセンス・免責事項

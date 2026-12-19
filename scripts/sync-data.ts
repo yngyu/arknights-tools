@@ -36,7 +36,7 @@ const GAMEDATA_BASE_URL =
 const BUILDING_DATA_URL = `${GAMEDATA_BASE_URL}/building_data.json`;
 const CHARACTER_TABLE_URL = `${GAMEDATA_BASE_URL}/character_table.json`;
 const USER_AGENT =
-  'arknights-tools-sync/1.0 (+https://github.com/yngyu/arknights-tools)';
+  'arknights-utility-sync/1.0 (+https://github.com/yngyu/arknights-utility)';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
